@@ -1,0 +1,66 @@
+$primaryColor: #4527a4;
+
+.babInspectorInfo {
+	padding: 6px;
+
+	a {
+		text-decoration: none;
+		font-weight: bold;
+	}
+}
+
+.bPlPanelBody {
+	.addItem {
+		button {
+			font-size: 15px;
+		}
+	}
+
+	span {
+		font-size: 14px;
+		color: #4b4bcf;
+		font-weight: 500;
+	}
+
+	.itemAction {
+
+		.removeItem,
+		.duplicateItem {
+			font-size: 13px;
+		}
+	}
+
+}
+
+.wp-block-bab-accordion {
+
+	.clipBtnWrapper {
+		text-align: center;
+		margin-bottom: 30px;
+		box-shadow: 0px !important;
+
+		p {
+			font-size: 16px;
+			font-weight: 500;
+		}
+
+		button {
+			border: none;
+			background: rgb(69, 39, 164);
+			color: rgb(255, 255, 255);
+			width: 100%;
+			display: flex;
+			justify-content: center;
+			font-size: 15px;
+			padding: 10px;
+			border-radius: 5px;
+			cursor: pointer;
+			transition: 0.3s;
+
+			&:hover {
+				background: rgb(69, 39, 164);
+				color: rgb(255, 255, 255);
+			}
+		}
+	}
+}

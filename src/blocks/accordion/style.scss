@@ -1,0 +1,177 @@
+.dashicons {
+	font-family: dashicons !important;
+}
+
+
+// Accordion
+.wp-block-bab-accordion {
+	* {
+		box-sizing: border-box;
+		margin: 0px;
+		padding: 0px;
+	}
+
+	position: relative;
+
+
+	.accordion-main-wrapper {
+
+		.babAccordion {
+			dt {
+				padding: 10px 14px;
+				margin: 0;
+				cursor: pointer;
+				display: flex;
+				align-items: center;
+				gap: 8px;
+
+
+				.icon {
+					display: flex;
+				}
+
+				.expanded {
+					display: none;
+				}
+
+				&.accordionExpanded {
+					.expanded {
+						display: inline-block;
+					}
+
+					.collapsed {
+						display: none;
+					}
+				}
+			}
+
+			dd {
+				padding: 10px;
+				margin: 0;
+				overflow: hidden;
+			}
+
+			&.horizontal {
+				display: flex;
+				height: 200px;
+
+				dt {
+
+					transform: rotate(180deg);
+					writing-mode: vertical-rl;
+				}
+
+				dd {
+					width: 0;
+					height: 100%;
+					display: none;
+					overflow: auto;
+
+					&::-webkit-scrollbar {
+						width: 6px;
+					}
+
+					&::-webkit-scrollbar-track {
+						background: transparent;
+					}
+
+					&::-webkit-scrollbar-thumb {
+						width: 5px;
+						background-color: darkgrey;
+						border-radius: 50px;
+					}
+				}
+
+				@media (max-width: 576px) {
+					flex-direction: column;
+					height: auto;
+
+					dt {
+						width: 100%;
+						height: auto;
+					}
+
+					dd {
+						width: 100%;
+						height: auto;
+					}
+				}
+			}
+		}
+
+
+		.themeFive {
+			width: 100%;
+
+			.acc-item {
+				.acc-btn {
+					width: 100%;
+					padding: 24px;
+					display: flex;
+					justify-content: space-between;
+					align-items: center;
+					cursor: pointer;
+				}
+
+				.acc-content-wrapper {
+					overflow: hidden;
+				}
+
+				.acc-content {
+					padding: 20px;
+				}
+			}
+		}
+
+
+
+
+		.themeSix {
+			margin: 0 auto;
+
+			.accordions {
+				list-style: none;
+				display: flex;
+				flex-direction: column;
+				gap: 15px;
+
+				.accordion {
+					transition: 0.3s ease;
+					overflow: hidden;
+
+					.accBtn {
+						cursor: pointer;
+						display: flex;
+						align-items: center;
+						justify-content: space-between;
+					}
+
+					.icons svg {
+						display: flex;
+						align-items: center;
+						justify-content: center;
+						border-radius: 4px;
+						padding: 6px;
+						transition: transform 0.4s ease;
+					}
+
+					.acc-content {
+						padding: 16px 20px;
+					}
+				}
+			}
+
+			@media (max-width: 767px) {
+				.accordions .accordion .acc-content {
+					padding: 16px 10px;
+				}
+			}
+
+
+		}
+
+
+
+	}
+
+}

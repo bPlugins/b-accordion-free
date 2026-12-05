@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Accordion Block — customizable interactive accordion builder">
+  <title>Accordion Block Icon</title>
+  <defs>
+    <linearGradient id="bab-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6155f5"/>
+      <stop offset="1" stop-color="#341b87"/>
+    </linearGradient>
+    <linearGradient id="bab-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="bab-glow" cx="0.5" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#8b7fff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8b7fff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bab-clip"><rect x="0" y="0" width="256" height="256" rx="56"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#bab-clip)">
+    <!-- Base background -->
+    <rect width="256" height="256" fill="url(#bab-tile)"/>
+    <circle cx="128" cy="80" r="110" fill="url(#bab-glow)"/>
+
+    <!-- Accordion Panel 1 (Collapsed) -->
+    <rect x="40" y="44" width="176" height="34" rx="8" fill="url(#bab-card)" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+    <rect x="56" y="58" width="80" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+    <!-- Chevron Down -->
+    <path d="M192 57 l6 6 l6 -6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Accordion Panel 2 (Expanded) -->
+    <rect x="40" y="90" width="176" height="82" rx="8" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+    <!-- Header row -->
+    <rect x="56" y="104" width="95" height="7" rx="3.5" fill="#ffffff"/>
+    <!-- Chevron Up -->
+    <path d="M192 113 l6 -6 l6 6" fill="none" stroke="#ff7a00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Content lines inside expanded panel -->
+    <rect x="56" y="125" width="144" height="4" rx="2" fill="#ffffff" fill-opacity="0.65"/>
+    <rect x="56" y="137" width="128" height="4" rx="2" fill="#ffffff" fill-opacity="0.65"/>
+    <rect x="56" y="149" width="90" height="4" rx="2" fill="#ffffff" fill-opacity="0.45"/>
+
+    <!-- Accordion Panel 3 (Collapsed) -->
+    <rect x="40" y="184" width="176" height="34" rx="8" fill="url(#bab-card)" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+    <rect x="56" y="198" width="70" height="6" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+    <!-- Chevron Down -->
+    <path d="M192 197 l6 6 l6 -6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
