@@ -1,7 +1,7 @@
 
 export function slideDown(el, duration = 300) {
     el.style.removeProperty('display');
-    let display = window.getComputedStyle(el).display;
+    let display = (el.ownerDocument.defaultView || window).getComputedStyle(el).display;
     if (display === 'none') display = 'block';
     el.style.display = display;
 
@@ -38,7 +38,7 @@ export function slideUp(el, duration = 300) {
 }
 
 export function slideToggle(el, duration = 300) {
-    if (window.getComputedStyle(el).display === 'none') {
+    if ((el.ownerDocument.defaultView || window).getComputedStyle(el).display === 'none') {
         return slideDown(el, duration);
     }
     return slideUp(el, duration);

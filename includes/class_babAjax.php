@@ -28,7 +28,7 @@ if ( ! class_exists( 'babAjax' ) ) {
                 wp_send_json_success( $db_data );
             }
 
-            $data = json_decode( stripslashes( wp_unslash( $_POST['data'] ) ), true );
+            $data = json_decode( sanitize_text_field( wp_unslash( $_POST['data'] ) ), true );
 
             if ( ! is_array( $data ) ) {
                 $data = [];

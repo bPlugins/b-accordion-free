@@ -19,7 +19,7 @@ const Default = ({ attributes, id }) => {
 
         babAccordion.current.innerHTML = renderToString(<Accordions accordions={accordions} accordionIcon={accordionIcon} />);
 
-        runAccordion(attributes, id, true, { activeIndex });
+        runAccordion(attributes, id, true, { activeIndex }, babAccordion.current);
     }, [accordions, layout, accordionIcon?.isIcon, accordionIcon?.upIcon, accordionIcon?.downIcon, accordionIcon?.iconColor]);
 
 

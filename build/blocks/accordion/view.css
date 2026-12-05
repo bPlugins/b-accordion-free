@@ -1,1 +1,133 @@
-.dashicons{font-family:dashicons!important}.wp-block-bab-accordion{position:relative}.wp-block-bab-accordion *{box-sizing:border-box;margin:0;padding:0}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt{align-items:center;cursor:pointer;display:flex;gap:8px;margin:0;padding:10px 14px}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt .icon{display:flex}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt .expanded{display:none}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt.accordionExpanded .expanded{display:inline-block}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt.accordionExpanded .collapsed{display:none}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dd{margin:0;overflow:hidden;padding:10px}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal{display:flex;height:200px}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dt{transform:rotate(180deg);writing-mode:vertical-rl}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd{display:none;height:100%;overflow:auto;width:0}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd::-webkit-scrollbar{width:6px}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd::-webkit-scrollbar-track{background:#0000}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd::-webkit-scrollbar-thumb{background-color:#a9a9a9;border-radius:50px;width:5px}@media(max-width:576px){.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal{flex-direction:column;height:auto}.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd,.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dt{height:auto;width:100%}}.wp-block-bab-accordion .accordion-main-wrapper .themeFive{width:100%}.wp-block-bab-accordion .accordion-main-wrapper .themeFive .acc-item .acc-btn{align-items:center;cursor:pointer;display:flex;justify-content:space-between;padding:24px;width:100%}.wp-block-bab-accordion .accordion-main-wrapper .themeFive .acc-item .acc-content-wrapper{overflow:hidden}.wp-block-bab-accordion .accordion-main-wrapper .themeFive .acc-item .acc-content{padding:20px}.wp-block-bab-accordion .accordion-main-wrapper .themeSix{margin:0 auto}.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions{display:flex;flex-direction:column;gap:15px;list-style:none}.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion{overflow:hidden;transition:.3s ease}.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .accBtn{align-items:center;cursor:pointer;display:flex;justify-content:space-between}.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .icons svg{align-items:center;border-radius:4px;display:flex;justify-content:center;padding:6px;transition:transform .4s ease}.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .acc-content{padding:16px 20px}@media(max-width:767px){.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .acc-content{padding:16px 10px}}
+/*!********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/blocks/accordion/style.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************/
+.dashicons {
+  font-family: dashicons !important;
+}
+
+.wp-block-bab-accordion {
+  position: relative;
+}
+.wp-block-bab-accordion * {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt {
+  padding: 10px 14px;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt .icon {
+  display: flex;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt .expanded {
+  display: none;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt.accordionExpanded .expanded {
+  display: inline-block;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dt.accordionExpanded .collapsed {
+  display: none;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion dd {
+  padding: 10px;
+  margin: 0;
+  overflow: hidden;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal {
+  display: flex;
+  height: 200px;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dt {
+  transform: rotate(180deg);
+  writing-mode: vertical-rl;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd {
+  width: 0;
+  height: 100%;
+  display: none;
+  overflow: auto;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd::-webkit-scrollbar {
+  width: 6px;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd::-webkit-scrollbar-track {
+  background: transparent;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd::-webkit-scrollbar-thumb {
+  width: 5px;
+  background-color: darkgrey;
+  border-radius: 50px;
+}
+@media (max-width: 576px) {
+  .wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal {
+    flex-direction: column;
+    height: auto;
+  }
+  .wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dt {
+    width: 100%;
+    height: auto;
+  }
+  .wp-block-bab-accordion .accordion-main-wrapper .babAccordion.horizontal dd {
+    width: 100%;
+    height: auto;
+  }
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeFive {
+  width: 100%;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeFive .acc-item .acc-btn {
+  width: 100%;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeFive .acc-item .acc-content-wrapper {
+  overflow: hidden;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeFive .acc-item .acc-content {
+  padding: 20px;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeSix {
+  margin: 0 auto;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion {
+  transition: 0.3s ease;
+  overflow: hidden;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .accBtn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .icons svg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  padding: 6px;
+  transition: transform 0.4s ease;
+}
+.wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .acc-content {
+  padding: 16px 20px;
+}
+@media (max-width: 767px) {
+  .wp-block-bab-accordion .accordion-main-wrapper .themeSix .accordions .accordion .acc-content {
+    padding: 16px 10px;
+  }
+}
+
+/*# sourceMappingURL=view.css.map*/

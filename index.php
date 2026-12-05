@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: Accordion Free
+ * Plugin Name: Accordion – Organize Content into Clean Collapsible Sections
  * Description: Display customizable accordion in beautiful way.
- * Version: 2.1.3
+ * Version: 2.1.4
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -10,7 +10,7 @@
  * Text Domain: b-accordion
  * @fs_free_only /vendor/freemius-lite
  */
- 
+  
 // ABS PATH
 if (!defined('ABSPATH')) {
 	exit;
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
 if (function_exists('ba_fs')) {
 	ba_fs()->set_basename(true, __FILE__);
 } else {
-	define('BAB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '2.1.3');
+	define('BAB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === sanitize_text_field(wp_unslash($_SERVER['HTTP_HOST'])) ? time() : '2.1.4');
 	define('BAB_DIR_URL', plugin_dir_url(__FILE__));
 	define('BAB_DIR_PATH', plugin_dir_path(__FILE__));
 	define('BAB_PLUGIN_BASENAME', plugin_basename(__FILE__));

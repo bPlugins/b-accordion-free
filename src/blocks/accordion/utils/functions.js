@@ -2,12 +2,23 @@ import { prefix } from "./data";
 import { produce } from "immer";
 const $ = jQuery;
 
-export const runAccordion = (attributes, id, isBackend = false, custom = {}) => {
+/**
+ * Starts the accordion behaviour.
+ *
+ * Pass the accordion element itself (el). With apiVersion 3 the block editor
+ * renders blocks inside an iframe, and a selector string run through this
+ * window's jQuery cannot reach elements inside that iframe.
+ */
+export const runAccordion = (attributes, id, isBackend = false, custom = {}, el = null) => {
 	const layout = attributes?.layout || 'vertical';
 
-	const sl = `#${id} .${prefix}`;
+	const $acc = el ? $(el) : $(`#${id} .${prefix}`);
 
-	'vertical' === layout && new $.Zebra_Accordion(sl, {
+	if (!$acc.length) {
+		return;
+	}
+
+	'vertical' === layout && new $.Zebra_Accordion($acc, {
 		animate_opacity: true,
 		collapsible: false,
 		expanded_class: 'accordionExpanded',
@@ -18,16 +29,19 @@ export const runAccordion = (attributes, id, isBackend = false, custom = {}) => 
 	});
 
 	'horizontal' === layout && $(function () {
-		$(`${sl} dt`).first().addClass('accordionExpanded');
+		const $dt = $acc.children('dt');
+		const $dd = $acc.children('dd');
+
+		$dt.first().addClass('accordionExpanded');
 
 		// Show First Info
-		$(`${sl} dd`).first().show().animate({ flexGrow: 1 });
+		$dd.first().show().animate({ flexGrow: 1 });
 
 		// Show Info On Click — .off() first so re-renders don't stack handlers
-		$(`${sl} dt`).off('click.babAccordion').on('click.babAccordion', function () {
-			$(this).addClass('accordionExpanded').siblings(`${sl} dt`).removeClass('accordionExpanded');
+		$dt.off('click.babAccordion').on('click.babAccordion', function () {
+			$(this).addClass('accordionExpanded').siblings('dt').removeClass('accordionExpanded');
 
-			$(this).next().show().animate({ flexGrow: 1 }).siblings(`${sl} dd`).animate({ flexGrow: 0 }, function () {
+			$(this).next().show().animate({ flexGrow: 1 }).siblings('dd').animate({ flexGrow: 0 }, function () {
 				$(this).hide();
 			});
 		});
