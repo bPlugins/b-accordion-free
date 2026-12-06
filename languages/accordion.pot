@@ -2,21 +2,21 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Accordion 2.1.3\n"
+"Project-Id-Version: Accordion – Organize Content into Clean Collapsible Sections 2.1.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/b-accordion\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02T03:56:04+00:00\n"
+"POT-Creation-Date: 2026-12-05T11:00:21+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: b-accordion\n"
 
 #. Plugin Name of the plugin
 #: index.php
-msgid "Accordion"
+msgid "Accordion – Organize Content into Clean Collapsible Sections"
 msgstr ""
 
 #. Description of the plugin
@@ -34,228 +34,8 @@ msgstr ""
 msgid "https://bplugins.com"
 msgstr ""
 
-#. translators: %d: Lifetime discount percentage.
-#: includes/admin/Deal.php:94
-#, php-format
-msgid "up to %d%%"
-msgstr ""
-
-#. translators: %d: Discount percentage.
-#: includes/admin/Deal.php:96
-#, php-format
-msgid "%d%%"
-msgstr ""
-
-#. translators: %d: Lifetime discount percentage.
-#: includes/admin/Deal.php:123
-#, php-format
-msgid "UP TO %d%%"
-msgstr ""
-
-#. translators: %d: Discount percentage.
-#: includes/admin/Deal.php:125
-#, php-format
-msgid "%d%% OFF"
-msgstr ""
-
-#: includes/admin/Deal.php:129
-msgid "Black Friday Deal"
-msgstr ""
-
-#: includes/admin/Deal.php:130
-msgid "Black Friday"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:389
-msgid "Accordion Block"
-msgstr ""
-
-#. translators: %s: The discount, e.g. "45%" or "up to 60%".
-#: includes/class-bab-promo-banner.php:400
-#, php-format
-msgid "Accordion Block Biggest Black Friday Sale is Live – Save %s!"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:406
-msgid "Upgrade to Accordion Block Pro at an exclusive Black Friday price! Unlock 6+ advanced accordion layouts, nested accordions, tabs, steps, 50+ stylish templates, and seamless customization!"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:409
-msgid "6+ Pro Accordion Blocks"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:410
-msgid "Nested Accordion & Tabs"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:411
-msgid "Multi-Step & Magnetic Accordion"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:412
-msgid "50+ Ready-made Templates"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:413
-msgid "Custom Icons & Smooth Animations"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:419
-msgid "Unlock PRO Features →"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:426
-msgid "Dismiss"
-msgstr ""
-
-#: includes/class-bab-promo-banner.php:427
-msgid "Dismiss banner"
-msgstr ""
-
-#. translators: %s: The discount, e.g. "45%" or "up to 60%".
-#: includes/class-bab-promo-link.php:87
-#, php-format
-msgid "Get Pro Now and Save %s in this BFCM!"
-msgstr ""
-
 #: includes/class_babBlockCategory.php:16
 msgid "B Accordion"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Black Friday · Cyber Monday"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "You are on the free version. Upgrade at our lowest price of the year and unlock premium themes, timeline layouts, the tabbed accordion and priority support."
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "5+ Premium Accordion Themes"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Pro designs on top of the three free themes"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Progress Timeline Accordion"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Show progress and milestones step by step"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Bold Geometric Style Theme"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "A bold, geometric look for standout sections"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Vertical & History Timelines"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Present history and events in a clean vertical timeline"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Tabbed Accordion Layout"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Combine tabs with accordion sections"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "Priority Pro Support Access"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-msgid "One-on-one email support for faster fixes"
-msgstr ""
-
-#: build/admin-dashboard.js:1
-#, js-format
-msgid "Sale ends %s. Prices are in USD."
-msgstr ""
-
-#: build/blocks/circle-accordion/view.js:1
-#: build/blocks/magnetic-accordion/view.js:1
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "None"
-msgstr ""
-
-#: build/blocks/circle-accordion/view.js:1
-#: build/blocks/magnetic-accordion/view.js:1
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "Fade"
-msgstr ""
-
-#: build/blocks/circle-accordion/view.js:1
-#: build/blocks/magnetic-accordion/view.js:1
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "Slide Up"
-msgstr ""
-
-#: build/blocks/circle-accordion/view.js:1
-#: build/blocks/magnetic-accordion/view.js:1
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "Slide Left"
-msgstr ""
-
-#: build/blocks/circle-accordion/view.js:1
-#: build/blocks/magnetic-accordion/view.js:1
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "Zoom In"
-msgstr ""
-
-#: build/blocks/magnetic-accordion/view.js:1
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "Slide Down"
-msgstr ""
-
-#: build/blocks/steps/view.js:1
-#: build/blocks/tabs/view.js:1
-msgid "Slide Right"
-msgstr ""
-
-#: build/blocks/accordion-parent/block.json
-msgctxt "block title"
-msgid "Accordion Builder"
-msgstr ""
-
-#: build/blocks/accordion-parent/block.json
-msgctxt "block description"
-msgid "Choose which B Accordion block to build."
-msgstr ""
-
-#: build/blocks/accordion-parent/block.json
-#: build/blocks/accordion/block.json
-#: build/blocks/magnetic-accordion/block.json
-#: build/blocks/nested-accordion/block.json
-#: build/blocks/tabs/block.json
-msgctxt "block keyword"
-msgid "accordion"
-msgstr ""
-
-#: build/blocks/accordion-parent/block.json
-msgctxt "block keyword"
-msgid "accordion builder"
-msgstr ""
-
-#: build/blocks/accordion-parent/block.json
-msgctxt "block keyword"
-msgid "template"
 msgstr ""
 
 #: build/blocks/accordion/block.json
@@ -270,164 +50,15 @@ msgstr ""
 
 #: build/blocks/accordion/block.json
 msgctxt "block keyword"
+msgid "accordion"
+msgstr ""
+
+#: build/blocks/accordion/block.json
+msgctxt "block keyword"
 msgid "horizontal accordion"
 msgstr ""
 
 #: build/blocks/accordion/block.json
 msgctxt "block keyword"
 msgid "vertical accordion"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block title"
-msgid "Circle Accordion"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block description"
-msgid "A numbered circle accordion with a synced image panel and autoplay. Ideal for onboarding steps, how-it-works sections and feature tours."
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block keyword"
-msgid "circle accordion"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block keyword"
-msgid "autoplay accordion"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block keyword"
-msgid "onboarding"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-#: build/blocks/steps/block.json
-msgctxt "block keyword"
-msgid "steps"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block keyword"
-msgid "how it works"
-msgstr ""
-
-#: build/blocks/circle-accordion/block.json
-msgctxt "block keyword"
-msgid "feature tour"
-msgstr ""
-
-#: build/blocks/magnetic-accordion/block.json
-msgctxt "block title"
-msgid "Magnetic Accordion"
-msgstr ""
-
-#: build/blocks/magnetic-accordion/block.json
-msgctxt "block description"
-msgid "A bold numbered FAQ accordion with an accent active card, optional image, and a magnetic hover button that follows the cursor."
-msgstr ""
-
-#: build/blocks/magnetic-accordion/block.json
-msgctxt "block keyword"
-msgid "magnetic"
-msgstr ""
-
-#: build/blocks/magnetic-accordion/block.json
-#: build/blocks/nested-accordion/block.json
-#: build/blocks/tabs/block.json
-msgctxt "block keyword"
-msgid "faq"
-msgstr ""
-
-#: build/blocks/magnetic-accordion/block.json
-msgctxt "block keyword"
-msgid "numbered accordion"
-msgstr ""
-
-#: build/blocks/magnetic-accordion/block.json
-#: build/blocks/nested-accordion/block.json
-msgctxt "block keyword"
-msgid "toggle"
-msgstr ""
-
-#: build/blocks/nested-accordion/block.json
-msgctxt "block title"
-msgid "Nested Accordion"
-msgstr ""
-
-#: build/blocks/nested-accordion/block.json
-msgctxt "block description"
-msgid "A multi-level nested accordion block for FAQs, documentation, and structured content with responsive styling and smooth animations."
-msgstr ""
-
-#: build/blocks/nested-accordion/block.json
-msgctxt "block keyword"
-msgid "nested accordion"
-msgstr ""
-
-#: build/blocks/nested-accordion/block.json
-msgctxt "block keyword"
-msgid "multilevel accordion"
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block title"
-msgid "Steps / How-To"
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block description"
-msgid "A step-by-step How-To block with numbered or icon markers, scroll animations and Google HowTo schema for rich results."
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block keyword"
-msgid "how to"
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block keyword"
-msgid "howto"
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block keyword"
-msgid "guide"
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block keyword"
-msgid "timeline"
-msgstr ""
-
-#: build/blocks/steps/block.json
-msgctxt "block keyword"
-msgid "schema"
-msgstr ""
-
-#: build/blocks/tabs/block.json
-msgctxt "block title"
-msgid "Tabs"
-msgstr ""
-
-#: build/blocks/tabs/block.json
-msgctxt "block description"
-msgid "Responsive tabbed content with smooth animations and an optional mobile accordion mode. Perfect for FAQs, features and documentation."
-msgstr ""
-
-#: build/blocks/tabs/block.json
-msgctxt "block keyword"
-msgid "tabs"
-msgstr ""
-
-#: build/blocks/tabs/block.json
-msgctxt "block keyword"
-msgid "tab"
-msgstr ""
-
-#: build/blocks/tabs/block.json
-msgctxt "block keyword"
-msgid "vertical tabs"
 msgstr ""

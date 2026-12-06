@@ -215,7 +215,6 @@ The JavaScript and CSS files in the `build/` folder are compiled from human-read
 * The uncompiled source is also included in the plugin itself, in the `src/` folder, together with `package.json` and `webpack.config.js`.
 * Shared admin dashboard components used by the build (bpl-tools): [https://github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools)
 * Zebra Accordion library (`assets/js/zebra_accordion.min.js`): [https://github.com/stefangabos/Zebra_Accordion](https://github.com/stefangabos/Zebra_Accordion)
-* Freemius Lite SDK (`vendor/freemius-lite/build/`), source in its `src/` folder: [https://github.com/bPlugins/freemius-lite](https://github.com/bPlugins/freemius-lite)
 
 = How to build =
 
@@ -240,13 +239,6 @@ This service is provided by bPlugins: [Terms of Service](https://bplugins.com/te
 
 In the block editor, the Accordion block's theme picker shows preview images loaded from `https://templates.bplugins.com`. The images are only requested when an editor hovers a theme in the picker. As with any image, the request includes the user's IP address and browser user agent.
 This service is provided by bPlugins: [Terms of Service](https://bplugins.com/terms-of-service/), [Privacy Policy](https://bplugins.com/privacy-policy/).
-
-= Usage data and updates (bPlugins / Freemius) – opt-in only =
-
-After activation, the plugin asks the administrator whether to share basic usage data. Nothing is sent unless the administrator clicks "Allow & Continue"; if the administrator skips, no data is sent.
-If the administrator opts in, the plugin sends the site URL, site name, admin URL, the administrator's name and email address, the WordPress, PHP and plugin versions, and the site language to `https://api.bplugins.com` and Freemius (`https://wp.freemius.com`). After that, the plugin's activation, deactivation and uninstall status is also sent. The data is used for security and feature-update notices, support and product improvement.
-bPlugins: [Terms of Service](https://bplugins.com/terms-of-service/), [Privacy Policy](https://bplugins.com/privacy-policy/).
-Freemius: [Terms of Service](https://freemius.com/terms/), [Privacy Policy](https://freemius.com/privacy/).
 
 = Freemius Checkout and Licensing =
 
@@ -342,6 +334,7 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 * Added: "External services" section in the readme.
 * Update: Accordion block now uses block apiVersion 3 (iframe editor compatible, WordPress 7.0+).
 * Fix: Accordion scripts now work inside the iframed block editor.
+* Removed: Freemius Lite SDK (usage-data opt-in screen, its admin notice and the redirect after activation). The plugin no longer collects or sends usage data.
 
 = 2.1.3 - 2026-12-02 =
 * Added: Black Friday deal page in the plugin menu (hidden on sites with an active Pro licence).
