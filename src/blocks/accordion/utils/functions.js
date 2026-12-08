@@ -18,6 +18,11 @@ export const runAccordion = (attributes, id, isBackend = false, custom = {}, el 
 		return;
 	}
 
+	// Zebra_Accordion 1.3+ binds one delegated handler on the <dl> itself. The editor
+	// re-runs this on the same <dl> after every change, so remove the old handlers
+	// first; otherwise a click would toggle the item twice.
+	$acc.off('click mouseover');
+
 	'vertical' === layout && new $.Zebra_Accordion($acc, {
 		animate_opacity: true,
 		collapsible: false,

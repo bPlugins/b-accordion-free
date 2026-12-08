@@ -14,11 +14,11 @@ if ( ! class_exists( 'babAjax' ) ) {
             $nonce = isset( $_POST['_wpnonce'] ) ? sanitize_text_field( wp_unslash( $_POST['_wpnonce'] ) ) : null;
 
             if ( ! wp_verify_nonce( $nonce, 'bab_admin_nonce' ) ) {
-                wp_send_json_error( 'Invalid Request' );
+                wp_send_json_error( __( 'Invalid request.', 'b-accordion' ) );
             }
 
             if ( ! current_user_can( 'manage_options' ) ) {
-                wp_send_json_error( 'Insufficient permission' );
+                wp_send_json_error( __( 'You are not allowed to change this setting.', 'b-accordion' ) );
             }
 
             $db_data = (array) get_option( 'bab_disabled_blocks', [] );
@@ -28,7 +28,9 @@ if ( ! class_exists( 'babAjax' ) ) {
                 wp_send_json_success( $db_data );
             }
 
-            $data = json_decode( sanitize_text_field( wp_unslash( $_POST['data'] ) ), true );
+            // Decoded first, then every item is cleaned below: sanitize_text_field() on the
+            // raw JSON could change the JSON itself before it is read.
+            $data = is_string( $_POST['data'] ) ? json_decode( wp_unslash( $_POST['data'] ), true ) : null; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- each item goes through sanitize_key() below.
 
             if ( ! is_array( $data ) ) {
                 $data = [];

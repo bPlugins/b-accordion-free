@@ -1,0 +1,17 @@
+# Files left out of the WordPress.org release (SVN trunk / zip).
+# Source (src/), package.json, package-lock.json and webpack.config.js stay in,
+# as WordPress.org guideline 4 asks.
+.git
+.github
+.gitignore
+.distignore
+.DS_Store
+node_modules
+closure
+marketing
+readme.md
+*.zip
+*.log
+*.map
+.env
+.bpl-tools-ref

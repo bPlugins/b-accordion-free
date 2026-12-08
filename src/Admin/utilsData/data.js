@@ -1,4 +1,7 @@
 
+// Plugin logo is bundled with the plugin (not loaded from ps.w.org).
+import pluginLogo from "../images/icon-128x128.png";
+
 const slug = "b-accordion";
 
 // Dashboard hero banner — self-contained inline SVG (vector, crisp at any
@@ -37,7 +40,7 @@ export const elementorTabIcon = (
 );
 
 export const dashboardInfo = (info) => {
-    const { version, isPremium, hasPro, licenseActiveNonce, adminUrl = '', nonce, action } = info;
+    const { version, isPremium, hasPro, adminUrl = '', nonce, action } = info;
     const proSuffix = isPremium ? ' Pro' : '';
 
     const adminBase = adminUrl ? adminUrl : 'wp-admin/';
@@ -57,8 +60,7 @@ export const dashboardInfo = (info) => {
         action,
         displayOurPlugins: true,
         media: {
-            logo: `https://ps.w.org/${slug}/assets/icon-128x128.png`,
-            banner: `https://ps.w.org/${slug}/assets/banner-772x250.png?rev=3401547`,
+            logo: pluginLogo,
             thumbnail: dashboardThumbnail,
         },
         pages: {
@@ -69,9 +71,7 @@ export const dashboardInfo = (info) => {
         freemius: {
             product_id: 20276,
             plan_id: 33669,
-            public_key: "pk_b7b1c44311a178ce74e0f0520d830",
         },
-        licenseActiveNonce,
         startButton: {
             label: "Start Now",
             url: `${cleanAdminUrl}post-new.php?post_type=accordion_block`,
@@ -157,6 +157,15 @@ export const welcomeInfo = () => {
         },
         changelogs: [
             {
+                version: "2.1.4 – 8 Dec, 2026",
+                type: 'update',
+                list: [
+                    '<strong>Update:</strong> Block apiVersion 3, works in the iframed editor (WordPress 7.0).',
+                    '<strong>Update:</strong> Source code, build steps and external services documented in the readme.',
+                    '<strong>Security:</strong> Accordion output and the [accordion] shortcode are sanitized on the server.',
+                ],
+            },
+            {
                 version: "2.1.3 – 2 Dec, 2026",
                 type: 'new',
                 list: [
@@ -175,14 +184,14 @@ export const welcomeInfo = () => {
                 version: "2.1.1 – 29 July, 2026",
                 type: 'update',
                 list: [
-                    '<strong>Update:</strong> Added new Blocks: Steps, Magnetic Accordion, Circle Accordion, Tabs, Nested Accordion',
+                    '<strong>Update:</strong> New blocks in B Accordion Pro: Steps, Magnetic Accordion, Circle Accordion, Tabs, Nested Accordion',
                 ],
             },
             {
                 version: "2.1.0 – 27 July, 2026",
                 type: 'new',
                 list: [
-                    '<strong>Update:</strong> Added new Blocks: Steps, Magnetic Accordion, Circle Accordion, Tabs, Nested Accordion',
+                    '<strong>Update:</strong> New blocks in B Accordion Pro: Steps, Magnetic Accordion, Circle Accordion, Tabs, Nested Accordion',
                 ],
             },
             {
@@ -290,8 +299,6 @@ export const welcomeInfo = () => {
         changelogsReadMoreLabel: 'View More Changelogs',
         proFeatures: [
             'Timeline templates - Line + Dot Color & Size Control or Year / Month Badge Customization.',
-            'Schema FAQ Rich Results – Better SEO & Visibility.',
-            'Shortcode support to display posts anywhere.',
             'Tabs templates – Multiple Tab Style Presets, Active Tab Color & Border Customization',
             'Color, icon, spacing & typography controls.',
             'Multiple Design templates: Timeline Accordion, Card Style Accordion, Tab + Accordion Combo',
@@ -310,87 +317,72 @@ export const demoInfo = {
             children: [
                 {
                     title: "B-Accordion - Default",
-                    type: "iframe",
                     url: "https://bblockswp.com/demo/b-accordion-default/",
                 },
                 {
                     title: "B-Accordion - Theme One",
-                    type: "iframe",
                     url: "https://bblockswp.com/demo/b-accordion-theme-one/",
                 },
                 {
                     title: "B-Accordion - Theme Two",
-                    type: "iframe",
                     url: "https://bblockswp.com/demo/b-accordion-theme-two/",
                 },
                 {
-                    title: "B-Accordion - Theme Three",
-                    type: "iframe",
+                    title: "B-Accordion - Theme Three (Pro)",
                     url: "https://bblockswp.com/demo/b-accordion-progress-timeline/",
                 },
                 {
-                    title: "B-Accordion - Theme Four",
-                    type: "iframe",
+                    title: "B-Accordion - Theme Four (Pro)",
                     url: "https://bblockswp.com/demo/b-accordion-geometric-bold/",
                 },
                 {
-                    title: "B-Accordion - Theme Five",
-                    type: "iframe",
+                    title: "B-Accordion - Theme Five (Pro)",
                     url: "https://bblockswp.com/demo/b-accordion-vertical-timeline/",
                 },
                 {
-                    title: "B-Accordion - Theme Six",
-                    type: "iframe",
+                    title: "B-Accordion - Theme Six (Pro)",
                     url: "https://bblockswp.com/demo/b-accordion-history-timeline/",
                 },
                 {
-                    title: "B-Accordion - Theme Seven",
-                    type: "iframe",
+                    title: "B-Accordion - Theme Seven (Pro)",
                     url: "https://bblockswp.com/demo/b-accordion-tabbed-accordion/",
                 }
             ]
         },
         {
             icon: '',
-            title: 'Nested Accordion',
-            type: 'iframe',
+            title: 'Nested Accordion (Pro)',
             url: 'https://bblockswp.com/demo/b-accordion-nested-accordion/'
         },
         {
             icon: '',
-            title: 'Steps / How-To',
-            type: 'iframe',
+            title: 'Steps / How-To (Pro)',
             url: 'https://bblockswp.com/demo/b-accordion-steps-how-to/'
         },
         {
             icon: '',
-            title: 'Tabs - Accordion',
-            type: 'iframe',
+            title: 'Tabs - Accordion (Pro)',
             url: 'https://bblockswp.com/demo/b-accordion-tabs-accordion/'
         },
         {
             icon: '',
-            title: 'Magnetic Accordion',
-            type: 'iframe',
+            title: 'Magnetic Accordion (Pro)',
             url: 'https://bblockswp.com/demo/b-accordion-magnetic-accordion/'
         },
         {
             icon: '',
-            title: 'Circle Accordion',
-            type: 'iframe',
+            title: 'Circle Accordion (Pro)',
             url: 'https://bblockswp.com/demo/b-accordion-circle-accordion/'
         },
         {
             icon: '',
             title: 'All Accordion',
-            type: 'iframe',
             url: 'https://bblockswp.com/demo/b-accordion-all-demo/'
         }
     ]
 };
 
 export const pricingInfo = {
-    logo: `https://ps.w.org/${slug}/assets/icon-128x128.png`, // Optional
     pluginId: 20276,
     planId: 33669,
     licenses: [

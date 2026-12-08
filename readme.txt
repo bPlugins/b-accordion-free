@@ -1,5 +1,5 @@
 === Accordion – Organize Content into Clean Collapsible Sections ===
-Contributors: bplugins, abuhayat, prosanta10, freemius
+Contributors: bplugins, abuhayat, prosanta10 
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: accordion, accordion block, horizontal accordion, FAQ, Gutenberg block
 Requires at least: 6.5
@@ -7,11 +7,11 @@ Tested up to: 7.1
 Stable tag: 2.1.4
 Requires PHP: 7.4
 License: GPLv3 or later
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
-
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+ 
 Create responsive vertical and horizontal accordions in Gutenberg for FAQs, documentation, product information, and collapsible content.
 
-=== Description === 
+== Description ==
 
 **Turn long, cluttered pages into clean, collapsible sections your visitors can scan in seconds - no code required.**
 
@@ -50,12 +50,12 @@ B Accordion includes a free Gutenberg accordion block with the essential tools f
 - **Dynamic Content Support:** Add text, images, and links inside accordion items for rich, flexible content areas.
 - **Custom Styling Options:** Control colors, backgrounds, and font sizes to match your website's design.
 - **Smooth Transition Animations:** Clean open and close animations that improve readability and user experience.
-- **Icon Support for Toggles:** Select built-in icons or upload custom icons for expand and collapse actions.
+- **Icon Support for Toggles:** Choose from built-in expand and collapse icons and set their position and colours.
 - **Unlimited Accordions:** Use as many accordion blocks as you need across posts and pages.
 - **Fast and Lightweight:** Optimized for performance with minimal impact on site speed.
 - **No Coding Required:** All settings are managed from the block sidebar - beginner-friendly by design.
 
-###B Accordion Pro Features — What Upgrading Adds
+### B Accordion Pro Features — What Upgrading Adds
 
 [**B Accordion Pro**](https://bplugins.com/products/b-accordion/pricing/) extends the free version with advanced layouts and premium accordion designs.
 
@@ -189,22 +189,22 @@ Enjoy your beautifully designed collapsible content!
 
 ### ⭐ Check out the Parent Plugin of this plugin-
 
-🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
+🔥 **[B Blocks](https://bblockswp.com)** – A collection of Gutenberg blocks for WordPress.
 
 
 ### ⭐ Check out our other WordPress Plugins-
 
-🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
+🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – An audio player for WordPress.
 
-🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
+🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – A video player for WordPress.
 
 🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embedder Plugin.
+🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Embed documents in WordPress.
 
-🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
+🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on your site.
 
-🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
+🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Display posts in grids, sliders and more.
 
 
 == Source Code ==
@@ -213,42 +213,62 @@ The JavaScript and CSS files in the `build/` folder are compiled from human-read
 
 * Full plugin source code (public repository): [https://github.com/bPlugins/b-accordion-free](https://github.com/bPlugins/b-accordion-free)
 * The uncompiled source is also included in the plugin itself, in the `src/` folder, together with `package.json` and `webpack.config.js`.
-* Shared admin dashboard components used by the build (bpl-tools): [https://github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools)
-* Zebra Accordion library (`assets/js/zebra_accordion.min.js`): [https://github.com/stefangabos/Zebra_Accordion](https://github.com/stefangabos/Zebra_Accordion)
+* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [2.0.1](https://github.com/bPlugins/bpl-tools/tree/v2.0.1)
+* Zebra Accordion 1.3.0, LGPL-3.0 (`assets/js/zebra_accordion.min.js`): [https://github.com/stefangabos/Zebra_Accordion](https://github.com/stefangabos/Zebra_Accordion)
+
+= Bundled third-party libraries =
+
+* Zebra Accordion 1.3.0 (LGPL-3.0): front-end accordion behaviour.
+* lucide-react (ISC), react-router-dom (MIT), immer (MIT): compiled into the `build/` files.
+* React, jQuery and the WordPress packages are not bundled; the plugin uses the copies that ship with WordPress.
 
 = How to build =
 
 1. Install Node.js (18 or newer) and npm.
 2. Clone the repository: `git clone https://github.com/bPlugins/b-accordion-free.git`
-3. Clone the shared components next to the plugin folder: `git clone https://github.com/bPlugins/bpl-tools.git` (the plugin source imports it from `../bpl-tools`).
+3. Clone the shared components next to the plugin folder, at the tag this release uses: `git clone --branch v2.0.1 https://github.com/bPlugins/bpl-tools.git` (the plugin source imports it from `../bpl-tools`).
 4. In the plugin folder run `npm install`.
 5. Run `npm run build` to generate the `build/` folder, or `npm start` for development.
 
 
 == External services ==
 
-This plugin connects to the external services listed below. No data is sent to any of them from your site's front end.
+This plugin can connect to the services below. Each one is contacted only after the action described for it, and none of them is contacted when the plugin is simply installed and active. Your site's front end contacts none of them.
 
-= bPlugins Product API =
+= bPlugins product API (api.bplugins.com) =
+Loads the current plans and prices of B Accordion Pro for the plugin's own **Pricing** and **Feature Comparison** pages (under **Accordion > Demo & Help**).
 
-Used on the plugin's admin dashboard ("Demo & Help" page) to show the current Pro plans, prices and feature comparison.
-When an administrator opens the pricing or feature comparison section of the dashboard, the plugin requests `https://api.bplugins.com/wp-json/bpl/v1/products/{product-id}`. Only the product ID is sent; no personal or site data is sent.
-This service is provided by bPlugins: [Terms of Service](https://bplugins.com/terms-of-service/), [Privacy Policy](https://bplugins.com/privacy-policy/).
+* **When:** Only when an administrator opens one of those pages.
+* **Data sent:** The product ID. Your browser makes the request, so the server also receives your IP address and your site's address as the origin.
+* **Terms of service:** https://bplugins.com/terms-of-service/
+* **Privacy policy:** https://bplugins.com/privacy-policy/
 
-= bPlugins Templates (theme preview images) =
+= Freemius checkout (checkout.freemius.com) =
+Processes the purchase when you buy the Pro plugin. The buy buttons on the **Pricing** and **Feature Comparison** pages open the checkout in a new browser tab. The plugin loads no Freemius script for this.
 
-In the block editor, the Accordion block's theme picker shows preview images loaded from `https://templates.bplugins.com`. The images are only requested when an editor hovers a theme in the picker. As with any image, the request includes the user's IP address and browser user agent.
-This service is provided by bPlugins: [Terms of Service](https://bplugins.com/terms-of-service/), [Privacy Policy](https://bplugins.com/privacy-policy/).
+* **When:** Only when you click a buy button.
+* **Data sent:** The plan, number of sites, and billing cycle you chose, and what you type into the checkout, which goes directly to Freemius. Freemius also receives your IP address and browser details.
+* **Terms of service:** https://freemius.com/terms/
+* **Privacy policy:** https://freemius.com/privacy/
 
-= Freemius Checkout and Licensing =
+= bPlugins demo site (bblockswp.com) =
+The **Demos** page of the dashboard links to live examples of the accordion.
 
-If an administrator chooses to purchase or activate a Pro license from the plugin's dashboard, the Freemius checkout or licensing service (`https://checkout.freemius.com`) is loaded. It receives only the purchase and license details the administrator enters, and only when the administrator starts that action.
-Freemius: [Terms of Service](https://freemius.com/terms/), [Privacy Policy](https://freemius.com/privacy/).
+* **When:** Only when you click a demo link. It opens in your browser; nothing is loaded from the demo site before that.
+* **Data sent:** Your browser requests the demo page, so the site receives your IP address and browser details.
+* **Terms of service:** https://bplugins.com/terms-of-service/
+* **Privacy policy:** https://bplugins.com/privacy-policy/
 
-= WordPress.org Plugin Directory =
+= WordPress.org Plugin Directory (api.wordpress.org, ps.w.org) =
+The **Our Plugins** page of the dashboard lists other bPlugins plugins using the public WordPress.org plugins API, and shows their icons from the WordPress.org plugin assets server.
 
-The "Our Plugins" section of the dashboard lists other bPlugins plugins using the public WordPress.org plugins API (`https://api.wordpress.org/plugins/info/1.2/`). No site or user data is sent.
+* **When:** Only when an administrator opens that page.
+* **Data sent:** No site or user data, apart from the IP address and browser details that every request includes.
+* **Privacy policy:** https://wordpress.org/about/privacy/
 
+== Privacy ==
+
+B Accordion does not collect, store or send any personal data. It sets no cookies and adds no tracking. The front end of your site makes no requests to outside servers.
 
 == Installation ==
 
@@ -333,7 +353,20 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 * Added: Human-readable source code (`src/`, `package.json`, `webpack.config.js`) and build instructions; public source repository linked in the readme.
 * Added: "External services" section in the readme.
 * Update: Accordion block now uses block apiVersion 3 (iframe editor compatible, WordPress 7.0+).
+* Update: Built with bpl-tools v2.0.1. The dashboard styles no longer hide WordPress or other plugins' admin notices, and the shared dashboard and editor strings now use the plugin's text domain (b-accordion) so they can be translated.
+* Update: External services section now says for each service exactly when it is contacted and what is sent; added the demo site links.
+* Fix: Uninstalling the free plugin no longer removes the Freemius settings that B Accordion Pro uses; on multisite every site is cleaned.
+* Fix: Dashboard error messages can now be translated.
 * Fix: Accordion scripts now work inside the iframed block editor.
+* Security: Accordion titles, content and style values are now sanitized on the server before they are printed (safe HTML only; style values cannot close the CSS rule).
+* Security: The [accordion] shortcode no longer shows password-protected accordions and prints only Accordion blocks.
+* Update: Theme preview images in the block editor are bundled with the plugin (no remote image requests).
+* Update: The Accordion post type is no longer locked to the Accordion block.
+* Update: Zebra Accordion library updated to 1.3.0 (adds ARIA attributes).
+* Update: All strings use the b-accordion text domain and are translatable.
+* Update: Plugin logo on the dashboard is bundled with the plugin (not loaded from ps.w.org); unused license-activation code removed from the free dashboard.
+* Update: Script handles are prefixed (bab-), asset versions no longer change on every page load, and an uninstall routine removes the plugin's options (accordion posts are kept).
+* Fix: Readme feature list now matches the free plugin (built-in toggle icons); remaining editor labels are translatable; the shortcode copy field no longer uses inline JavaScript.
 * Removed: Freemius Lite SDK (usage-data opt-in screen, its admin notice and the redirect after activation). The plugin no longer collects or sends usage data.
 
 = 2.1.3 - 2026-12-02 =
@@ -361,7 +394,7 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 * Added: New Dashboard.
 
 = 2.0.1 - 2026-02-05 =
-* Added: Schema markup support for better SEO and rich results.
+* Added: FAQ schema markup support.
 
 = 2.0.0 - 2025-12-24 =
 * Updated with new a lot features and major updates of the plugin.
@@ -397,17 +430,5 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 
 == Upgrade Notice ==
 
-= 2.0.0 - 2025-12-24 =
-* Updated with new a lot features and major updates of the plugin
-
-= 1.0.3 =
-* Reduce assets loads
-
-= 1.0.2 =
-* Support for HTML content
-
-= 1.0.1 =
-* Add translate feature
-
-= 1.0.0 =
-* Initial Release
+= 2.1.4 =
+The accordion block now works in the iframed block editor (WordPress 7.0), and accordion output is sanitized on the server. Saved accordions keep their content and design.

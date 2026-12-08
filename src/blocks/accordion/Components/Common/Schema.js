@@ -1,7 +1,8 @@
+// DOMParser builds an inert document: unlike innerHTML on a live element,
+// it never loads images or runs inline handlers (<img onerror>) while parsing.
 const stripHtml = (html) => {
-	const el = document.createElement('div');
-	el.innerHTML = String(html);
-	return (el.textContent || '').replace(/\s+/g, ' ').trim();
+	const doc = new window.DOMParser().parseFromString(String(html ?? ''), 'text/html');
+	return (doc.body?.textContent || '').replace(/\s+/g, ' ').trim();
 };
 
 export function renderFaqSchema(attributes, blockId = 'default') {

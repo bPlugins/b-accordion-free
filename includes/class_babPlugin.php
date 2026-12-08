@@ -28,8 +28,13 @@ if (!class_exists('babPlugin')) {
             global $typenow;
 
             if ('accordion_block' === $typenow) {
-                wp_enqueue_script('shortcode-js', BAB_DIR_URL . 'build/shortcode.js', [], BAB_PLUGIN_VERSION, true);
-                wp_enqueue_style('shortcode-css', BAB_DIR_URL . 'build/shortcode.css', [], BAB_PLUGIN_VERSION);
+                $shortcodeAsset = BAB_DIR_PATH . 'build/shortcode.asset.php';
+                $shortcodeAsset = file_exists($shortcodeAsset) ? include $shortcodeAsset : [];
+                $shortcodeDeps  = isset($shortcodeAsset['dependencies']) && is_array($shortcodeAsset['dependencies']) ? $shortcodeAsset['dependencies'] : [];
+
+                wp_enqueue_script('bab-shortcode', BAB_DIR_URL . 'build/shortcode.js', $shortcodeDeps, BAB_PLUGIN_VERSION, true);
+                wp_set_script_translations('bab-shortcode', 'b-accordion');
+                wp_enqueue_style('bab-shortcode', BAB_DIR_URL . 'build/shortcode.css', [], BAB_PLUGIN_VERSION);
             }
 
             if ('accordion_block_page_bab_Dashboard' === $screen) {
@@ -42,15 +47,16 @@ if (!class_exists('babPlugin')) {
                 $asset = include $assetFile;
                 $deps  = isset($asset['dependencies']) && is_array($asset['dependencies']) ? $asset['dependencies'] : [];
 
-                wp_enqueue_script('vgb-admin-script', BAB_DIR_URL . 'build/admin-dashboard.js', array_merge($deps, ['wp-util']), BAB_PLUGIN_VERSION, true);
+                wp_enqueue_script('bab-admin-dashboard', BAB_DIR_URL . 'build/admin-dashboard.js', array_merge($deps, ['wp-util']), BAB_PLUGIN_VERSION, true);
+                wp_set_script_translations('bab-admin-dashboard', 'b-accordion');
 
-                wp_enqueue_style('vgb-admin-style', BAB_DIR_URL . 'build/admin-dashboard.css', false, BAB_PLUGIN_VERSION);
+                wp_enqueue_style('bab-admin-dashboard', BAB_DIR_URL . 'build/admin-dashboard.css', false, BAB_PLUGIN_VERSION);
             }
 
         }
         public function enqueueBlockAssets()
         {
-            wp_register_script('zebra_accordion', BAB_ASSETS_DIR . 'js/zebra_accordion.min.js', ['jquery'], BAB_PLUGIN_VERSION, true);
+            wp_register_script('bab-zebra-accordion', BAB_ASSETS_DIR . 'js/zebra_accordion.min.js', ['jquery'], BAB_PLUGIN_VERSION, true);
         }
         public function bab_shortcode_handler($atts)
         {
@@ -61,21 +67,30 @@ if (!class_exists('babPlugin')) {
                 $atts,
                 'accordion'
             );
-            $post_id = intval($atts['id']);
+            $post_id = absint($atts['id']);
             if (!$post_id) {
-                return '<p>Please provide a valid ID.</p>';
+                return '<p>' . esc_html__('Please provide a valid ID.', 'b-accordion') . '</p>';
             }
-            $post = get_post(absint($post_id));
+            $post = get_post($post_id);
             if (
                 !$post ||
-                $post->post_type !== 'accordion_block' ||
-                $post->post_status !== 'publish'
+                'accordion_block' !== $post->post_type ||
+                'publish' !== $post->post_status ||
+                post_password_required($post)
             ) {
-                return '<p>Invalid accordion ID.</p>';
+                return '<p>' . esc_html__('Invalid accordion ID.', 'b-accordion') . '</p>';
             }
 
-            // do_blocks() also registers the block's style/script assets for this request.
-            return do_blocks($post->post_content);
+            // Render only the Accordion blocks saved in this post, nothing else.
+            // render_block() also enqueues the block's style/script assets.
+            $output = '';
+            foreach (parse_blocks($post->post_content) as $block) {
+                if (isset($block['blockName']) && 'bab/accordion' === $block['blockName']) {
+                    $output .= render_block($block);
+                }
+            }
+
+            return $output;
         }
     }
 }

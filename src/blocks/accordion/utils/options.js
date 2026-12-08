@@ -1,35 +1,40 @@
 import { __ } from '@wordpress/i18n';
 
+// Theme preview images are bundled with the plugin (no request to a remote server).
+import themeDefaultImg from '../images/accordion-template-1.png';
+import themeOneImg from '../images/accordion-template-2.png';
+import themeTwoImg from '../images/accordion-template-3.png';
+
 export const generalStyleTabs = [
-	{ name: 'general', title: __('General', 'accordion') },
-	{ name: 'style', title: __('Style', 'accordion') }
+	{ name: 'general', title: __('General', 'b-accordion') },
+	{ name: 'style', title: __('Style', 'b-accordion') }
 ];
 
 export const themeOptions = [
-	{ label: "Default", value: "default" },
-	{ label: "Theme One", value: "themeSix" },
-	{ label: "Theme Two", value: "themeOne" },
+	{ label: __("Default", "b-accordion"), value: "default" },
+	{ label: __("Theme One", "b-accordion"), value: "themeSix" },
+	{ label: __("Theme Two", "b-accordion"), value: "themeOne" },
 ];
 
 export const toolTipPresets = [
 	{
-		label: "Default",
+		label: __("Default", "b-accordion"),
 		value: "default",
-		img: "https://templates.bplugins.com/wp-content/uploads/2025/12/accordion-template-1.png",
+		img: themeDefaultImg,
 		height: "auto",
 		width: "160px"
 	},
 	{
-		label: "Theme One",
+		label: __("Theme One", "b-accordion"),
 		value: "themeSix",
-		img: "https://templates.bplugins.com/wp-content/uploads/2025/12/accordion-template-2.png",
+		img: themeOneImg,
 		height: "auto",
 		width: "160px"
 	},
 	{
-		label: "Theme Two",
+		label: __("Theme Two", "b-accordion"),
 		value: "themeOne",
-		img: "https://templates.bplugins.com/wp-content/uploads/2025/12/accordion-template-3.png",
+		img: themeTwoImg,
 		height: "auto",
 		width: "160px"
 	}

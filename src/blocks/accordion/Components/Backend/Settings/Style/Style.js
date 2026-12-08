@@ -14,17 +14,17 @@ const Style = ({ attributes, setAttributes, device }) => {
 
     return (
         <>
-            <PanelBody className='bPlPanelBody' title={__('Title', 'accordion')}>
+            <PanelBody className='bPlPanelBody' title={__('Title', 'b-accordion')}>
                 <Typography value={titleTypo} onChange={val => setAttributes({ titleTypo: val })} defaults={{ fontSize: { desktop: 16, tablet: 16, mobile: 16 }, fontWeight: 700 }} />
 
                 <ColorsControl value={titleColors} onChange={val => setAttributes({ titleColors: val })} defaults={{ color: '#fff', bg: '#4527a4' }} />
 
-                <ColorsControl label={__(`${theme === 'themeSix' ? 'Icon Colors' : 'Active Colors'}`, 'accordion')} value={titleActiveColors} onChange={val => setAttributes({ titleActiveColors: val })} defaults={{ color: '#fff', bg: '#8344c5' }} />
+                <ColorsControl label={__(`${theme === 'themeSix' ? 'Icon Colors' : 'Active Colors'}`, 'b-accordion')} value={titleActiveColors} onChange={val => setAttributes({ titleActiveColors: val })} defaults={{ color: '#fff', bg: '#8344c5' }} />
 
-                <BorderBoxControl className='mt20' label={__('Border')} value={titleBorder?.normal} onChange={val => setAttributes({ titleBorder: { ...titleBorder, normal: val } })} />
+                <BorderBoxControl className='mt20' label={__('Border', 'b-accordion')} value={titleBorder?.normal} onChange={val => setAttributes({ titleBorder: { ...titleBorder, normal: val } })} />
 
                 {
-                    'default' !== theme ? null : <BorderBoxControl className='mt20 mb10' label={__('Active Border')} value={titleBorder?.active} onChange={val => setAttributes({ titleBorder: { ...titleBorder, active: val } })} />
+                    'default' !== theme ? null : <BorderBoxControl className='mt20 mb10' label={__('Active Border', 'b-accordion')} value={titleBorder?.active} onChange={val => setAttributes({ titleBorder: { ...titleBorder, active: val } })} />
                 }
 
                 {
@@ -48,12 +48,12 @@ const Style = ({ attributes, setAttributes, device }) => {
                     />
                 }
                 {
-                    'default' !== theme ? null : <span>{__('On horizontal layout the border will work different. All side will work for opposite.', 'accordion')}</span>
+                    'default' !== theme ? null : <span>{__('On horizontal layout the border will work different. All side will work for opposite.', 'b-accordion')}</span>
                 }
 
             </PanelBody>
 
-            <PanelBody className='bPlPanelBody' title={__('Content', 'accordion')} initialOpen={false}>
+            <PanelBody className='bPlPanelBody' title={__('Content', 'b-accordion')} initialOpen={false}>
 
                 <Typography value={contentTypo} onChange={val => setAttributes({ contentTypo: val })} defaults={{ fontSize: { desktop: 15, tablet: 15, mobile: 15 } }} />
 
@@ -62,7 +62,7 @@ const Style = ({ attributes, setAttributes, device }) => {
                 {
                     'themeSix' !== theme ? null : <ShadowControl
                         className="mt20"
-                        label={__('Shadow container:', 'accordion')}
+                        label={__('Shadow container:', 'b-accordion')}
                         value={shadow}
                         onChange={val => setAttributes({ shadow: val })}
                         defaults={[{ hOffset: '', vOffset: '', blur: '30px', spreed: '', color: '#6e8faf4d', isInset: false }]}
@@ -72,15 +72,15 @@ const Style = ({ attributes, setAttributes, device }) => {
             </PanelBody>
 
             {
-                'themeOne' !== theme ? null : <PanelBody className='bPlPanelBody' title={__('Toggle Icon', 'accordion')} initialOpen={false}>
-                    <ColorControl label={__('Icon Color', 'accordion')} value={iconColor} onChange={(val) => {
+                'themeOne' !== theme ? null : <PanelBody className='bPlPanelBody' title={__('Toggle Icon', 'b-accordion')} initialOpen={false}>
+                    <ColorControl label={__('Icon Color', 'b-accordion')} value={iconColor} onChange={(val) => {
                         const newColor = produce(accordionIcon, draft => {
                             draft.iconColor = val
                         })
                         setAttributes({ accordionIcon: newColor })
                     }} defaultColor='#fff' />
 
-                    <ColorControl label={__('Icon Active Color', 'accordion')} value={activeIconColor} onChange={(val) => {
+                    <ColorControl label={__('Icon Active Color', 'b-accordion')} value={activeIconColor} onChange={(val) => {
                         const newColor = produce(accordionIcon, draft => {
                             draft.activeIconColor = val
                         })

@@ -1,4 +1,5 @@
 {
+  "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "bab/accordion",
   "title": "Accordion",
@@ -21,13 +22,13 @@
       "default": 0
     },
     "enableFaqSchema": {
-			"type": "boolean",
-			"default": true
-		},
-		"maxFaqItems": {
-			"type": "number",
-			"default": 2
-		},
+      "type": "boolean",
+      "default": true
+    },
+    "maxFaqItems": {
+      "type": "number",
+      "default": 2
+    },
     "theme": {
       "type": "string",
       "default": "default"
@@ -386,13 +387,13 @@
   },
   "editorScript": [
     "file:./index.js",
-    "zebra_accordion"
+    "bab-zebra-accordion"
   ],
   "editorStyle": "file:./index.css",
   "style": "file:./view.css",
   "render": "file:./render.php",
   "viewScript": [
     "file:./view.js",
-    "zebra_accordion"
+    "bab-zebra-accordion"
   ]
 }
