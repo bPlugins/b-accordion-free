@@ -11,13 +11,15 @@ if (!class_exists('babPlugin')) {
         {
             add_action('plugins_loaded', [$this, 'pluginsDependency']);
             add_action('admin_enqueue_scripts', [$this, 'adminEnqueueScripts']);
+            // [accordion] stays registered as before so saved posts keep working.
+            // [bab_accordion] is the prefixed name for the same output.
             add_shortcode('accordion', [$this, 'bab_shortcode_handler']);
+            add_shortcode('bab_accordion', [$this, 'bab_shortcode_handler']);
             add_action('enqueue_block_assets', [$this, 'enqueueBlockAssets']);
 
         }
         public function pluginsDependency()
         {
-            require_once BAB_DIR_PATH . 'includes/function.php';
             require_once BAB_DIR_PATH . 'includes/class_babBlockCategory.php';
             require_once BAB_DIR_PATH . 'accordion-block.php';
             require_once BAB_DIR_PATH . 'includes/class_babAdmin.php';

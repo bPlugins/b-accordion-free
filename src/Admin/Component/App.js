@@ -21,7 +21,7 @@ const freeBlocks = blocks;
 import useBlocksSettings from "../utilsData/useBlocksSettings";
 
 const App = (props) => {
-  const { isPremium, adminUrl, action, nonce } = props;
+  const { adminUrl, action, nonce } = props;
 
   const { data, internalStatus, saveToBackend } = useBlocksSettings(action, nonce);
 
@@ -37,7 +37,6 @@ const App = (props) => {
             path="blocks"
             element={
               <Blocks
-                isPremium={isPremium}
                 disabledBlocks={data}
                 onChange={saveToBackend}
                 allBlocks={freeBlocks}
@@ -51,21 +50,17 @@ const App = (props) => {
             element={<Demos {...props} demoInfo={demoInfo} />}
           />
 
-          {!isPremium && (
-            <Route
-              path="pricing"
-              element={
-                <Pricing pricingInfo={pricingInfo} options={{}} {...props} />
-              }
-            />
-          )}
+          <Route
+            path="pricing"
+            element={
+              <Pricing pricingInfo={pricingInfo} options={{}} {...props} />
+            }
+          />
 
-          {!isPremium && (
-            <Route
-              path="feature-comparison"
-              element={<FeatureCompare plans={["free", "pro"]} {...props} />}
-            />
-          )}
+          <Route
+            path="feature-comparison"
+            element={<FeatureCompare plans={["free", "pro"]} {...props} />}
+          />
 
           <Route path="our-plugins" element={<OurPlugins {...props} />} />
 

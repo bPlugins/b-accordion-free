@@ -71,6 +71,7 @@ B Accordion includes a free Gutenberg accordion block with the essential tools f
 - **Circle Accordion Block** - a new circle based accordion layout for large content sections.
 - **Tabs Block** - a new tabs layout combining tabs and accordions for large content sections.
 - **Nested Accordion Block** - a new nested accordion layout combining tabs and accordions for large content sections.
+- **Steps Block** - create visual step-by-step content.
 
 ### Priority Technical Support: Get faster access to developer support for assistance, fixes, and updates.
 
@@ -101,58 +102,9 @@ Use accordion layouts and Pro timeline themes to present milestones, project pha
 Break large amounts of information into smaller expandable sections to make content easier to navigate and consume.
 
 
-### Who Can Use B Accordion?
+### Vertical and Horizontal Accordions
 
-B Accordion is useful for:
-
-- Bloggers
-- Website owners
-- Freelancers
-- Agencies
-- Developers
-- SaaS businesses
-- E-commerce websites
-- Documentation websites
-- Educational websites
-- Product and service businesses
-
-### Horizontal Accordion for WordPress
-
-B Accordion supports horizontal accordion layouts for websites that need a more visual way to organize content.
-
-Horizontal accordions can be useful for feature sections, product information, portfolios, services, and other content where a horizontal layout works better than a traditional vertical accordion.
-
-### Vertical Accordion for WordPress 
-
-Create traditional vertical accordion sections directly in Gutenberg.
-
-Vertical accordions are especially useful for FAQs, documentation, feature lists, instructions, product information, and long-form content.
-
-### Responsive Accordion Block 
-
-B Accordion is designed for responsive layouts.
-
-Accordion content can adapt across:
-
- - Desktop
- - Tablet
- - Mobile
-
-This helps provide a consistent browsing experience across different screen sizes.
-
-### New Blocks in B Accordion Pro
-
-Create more than traditional accordion sections with additional interactive layouts.
-
-**Steps Block** – Create visual step-by-step content.
-
-**Magnetic Accordion** – Create interactive accordion panels with a magnetic-style layout.
-
-**Circle Accordion** – Present content using a circular accordion design.
-
-**Tabs Block** – Organize related content into tabbed sections.
-
-**Nested Accordion** – Create expandable accordion sections inside other content structures.
+Use vertical accordions for FAQs, documentation and long-form content, or horizontal accordions for feature sections, services and portfolios. Both layouts are responsive on desktop, tablet and mobile.
 
 == SEO-Friendly Accordion Content ==
 
@@ -175,7 +127,7 @@ Getting started with B Accordion is quick and easy!
 
 1. **Install** and **activate** the plugin.
 2. Open the page or post into WordPress block editor.
-3. Add the **Accordion** block from the Widgets block category.
+3. Add the **B Accordion** block (search for "accordion" in the block inserter).
 4. Configure content and styles from the block settings panel.
 5. **Save** or **publish** your page.
 
@@ -192,19 +144,7 @@ Enjoy your beautifully designed collapsible content!
 🔥 **[B Blocks](https://bblockswp.com)** – A collection of Gutenberg blocks for WordPress.
 
 
-### ⭐ Check out our other WordPress Plugins-
-
-🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – An audio player for WordPress.
-
-🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – A video player for WordPress.
-
-🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
-
-🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Embed documents in WordPress.
-
-🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on your site.
-
-🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Display posts in grids, sliders and more.
+More plugins by bPlugins: [bplugins.com](https://bplugins.com/)
 
 
 == Source Code ==
@@ -297,7 +237,7 @@ B Accordion is a WordPress Gutenberg block plugin for creating responsive expand
 Yes. B Accordion includes a free accordion block with multiple layouts, themes, styling options, responsive design, icons, animations, and other features.
 
 = Can I create an FAQ accordion in WordPress? =
-Yes. Add the Accordion block to your page, use each item title for a question, and place the answer inside the expandable content panel.
+Yes. Add the B Accordion block to your page, use each item title for a question, and place the answer inside the expandable content panel.
 
 = Can I create a horizontal accordion? =
 Yes. B Accordion supports both vertical and horizontal accordion layouts.
@@ -368,6 +308,12 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 * Update: Script handles are prefixed (bab-), asset versions no longer change on every page load, and an uninstall routine removes the plugin's options (accordion posts are kept).
 * Fix: Readme feature list now matches the free plugin (built-in toggle icons); remaining editor labels are translatable; the shortcode copy field no longer uses inline JavaScript.
 * Removed: Freemius Lite SDK (usage-data opt-in screen, its admin notice and the redirect after activation). The plugin no longer collects or sends usage data.
+* Update: The block is now called "B Accordion" in the block inserter, so it is not confused with the WordPress core Accordion block. Saved blocks are not affected.
+* Added: The [bab_accordion id="…"] shortcode. The old [accordion id="…"] shortcode keeps working.
+* Fix: The dashboard no longer mentions layouts and theme counts the free plugin does not have; unused premium checks and two unused images removed.
+* Update: Shorter readme.
+* Update: The ESLint settings moved from the hidden .eslintrc.js file into package.json, so the plugin ships no hidden files.
+* Update: The Pro card on the dashboard is now headed "What B-Accordion Pro Adds".
 
 = 2.1.3 - 2026-12-02 =
 * Added: Black Friday deal page in the plugin menu (hidden on sites with an active Pro licence).

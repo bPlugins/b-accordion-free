@@ -1,4 +1,6 @@
 import { createRoot } from 'react-dom/client';
+import { addFilter } from '@wordpress/hooks';
+import { __ } from '@wordpress/i18n';
 
 import './dashboard.scss';
 import App from './Component/App';
@@ -28,6 +30,17 @@ const mount = (id, render) => {
 
 	el.removeAttribute('data-info');
 };
+
+// The Pro card heading comes from bpl-tools ("Go %s Pro & Unlock More!").
+// Swap only that one string, through the standard i18n filter, for plainer wording.
+// Every other string, and bpl-tools itself, stay as they are.
+addFilter('i18n.gettext_b-accordion', 'b-accordion/pro-card-heading', (translation, text) => {
+	if ('Go %s Pro & Unlock More!' === text) {
+		/* translators: %s: Plugin name. */
+		return __('What %s Pro Adds', 'b-accordion');
+	}
+	return translation;
+});
 
 document.addEventListener('DOMContentLoaded', () => {
 	mount('vgbDashboard', info => <App {...dashboardInfo(info)} />);

@@ -6,7 +6,7 @@ const docsURL = 'https://bplugins.com/docs';
 export default [
 	{
 		name: 'accordion',
-		title: 'Accordion',
+		title: 'B Accordion',
 		icon: accordionIcon,
 		demo: 'https://bblockswp.com/demo/b-accordion-all-demo/',
 		docs: `${docsURL}/b-accordion/`,
