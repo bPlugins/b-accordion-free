@@ -22,7 +22,7 @@ B Accordion is a WordPress Gutenberg accordion block plugin for creating expanda
 Add an accordion block, enter your content, choose a layout, and customize its appearance from the WordPress block editor. No coding is required.
 
 Whether you need a simple FAQ section or a more visual horizontal accordion, B Accordion helps organize information into clear, easy-to-navigate panels.
-
+ 
 
 ### What Is B Accordion?
 
