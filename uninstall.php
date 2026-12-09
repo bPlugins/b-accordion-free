@@ -2,9 +2,12 @@
 /**
  * Runs when the plugin is deleted from the Plugins screen.
  *
- * Removes this plugin's own options. Accordion posts (the accordion_block
- * post type) are user content and are kept, so reinstalling the plugin brings
- * every accordion back. On multisite every site of the network is cleaned.
+ * Always removes the options left by the old Freemius Lite SDK. Accordions
+ * (the accordion_block post type) and the plugin's settings are deleted only
+ * when an administrator turned on "Delete plugin data on uninstall" on the
+ * dashboard's Settings page (off by default), so by default reinstalling the
+ * plugin brings every accordion back. On multisite each site follows its own
+ * setting.
  */
 
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
@@ -43,7 +46,27 @@ function bab_uninstall_site() {
 		delete_option( $bab_option );
 	}
 
+	$bab_options = get_option( 'bab_options', [] );
+	if ( ! is_array( $bab_options ) || empty( $bab_options['delete_data'] ) ) {
+		return;
+	}
+
+	// Every status, trash and auto-drafts included.
+	$bab_posts = get_posts(
+		[
+			'post_type'        => 'accordion_block',
+			'post_status'      => array_keys( get_post_stati() ),
+			'numberposts'      => -1,
+			'fields'           => 'ids',
+		]
+	);
+	foreach ( $bab_posts as $bab_post_id ) {
+		// Revisions and post meta go with the post.
+		wp_delete_post( $bab_post_id, true );
+	}
+
 	delete_option( 'bab_disabled_blocks' );
+	delete_option( 'bab_options' );
 }
 
 if ( is_multisite() ) {

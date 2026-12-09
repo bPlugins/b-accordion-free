@@ -38,7 +38,6 @@ if (!function_exists('bab_free_bootstrap')) {
 		define('BAB_DIR_PATH', plugin_dir_path(__FILE__));
 		define('BAB_PLUGIN_BASENAME', plugin_basename(__FILE__));
 		define('BAB_ASSETS_DIR', plugin_dir_url(__FILE__) . 'assets/');
-		define('BAB_HAS_PRO', false);
 
 		require_once BAB_DIR_PATH . 'includes/class_babPlugin.php';
 		new babPlugin();

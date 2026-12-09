@@ -11,9 +11,11 @@ import Pricing from "../../../../bpl-tools/Admin/Pricing";
 import FeatureCompare from "../../../../bpl-tools/Admin/FeatureCompare";
 import OurPlugins from "../../../../bpl-tools/Admin/OurPlugins";
 import Welcome from "../../../../bpl-tools/Admin/Welcome";
+import Settings from "../../../../bpl-tools/Admin/Settings";
 
 import Layout from "./Layout";
-import { demoInfo, pricingInfo, welcomeInfo } from '../utilsData/data';
+import GoogleFontsSetting from "./GoogleFontsSetting";
+import { demoInfo, pricingInfo, settingsInfo, welcomeInfo } from '../utilsData/data';
 import blocks from "../utilsData/blocks";
 
 // Only this plugin's own block is listed. Pricing and Feature Comparison describe Pro.
@@ -63,6 +65,15 @@ const App = (props) => {
           />
 
           <Route path="our-plugins" element={<OurPlugins {...props} />} />
+
+          <Route
+            path="settings"
+            element={
+              <Settings {...props} {...settingsInfo}>
+                <GoogleFontsSetting {...props} />
+              </Settings>
+            }
+          />
 
           <Route path="*" element={<Navigate to="/welcome" replace />} />
         </Route>

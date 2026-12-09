@@ -68,7 +68,9 @@
     "globals": {
       "wp": "readonly",
       "jQuery": "readonly",
-      "bAIsPipeChecker": "readonly"
+      "bAIsPipeChecker": "readonly",
+      "babgooglefonts": "readonly",
+      "babgooglefontsurl": "readonly"
     },
     "parserOptions": {
       "ecmaFeatures": {

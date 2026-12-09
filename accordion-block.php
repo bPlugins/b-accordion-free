@@ -13,6 +13,7 @@ if (!class_exists('babBlock')) {
 
         public function __construct() {
             add_action('init', [$this, 'onInit']);
+            add_action('enqueue_block_editor_assets', [$this, 'editorGoogleFonts']);
         }
 
         public function onInit() {
@@ -23,6 +24,40 @@ if (!class_exists('babBlock')) {
                     register_block_type($block_path);
                 }
             }
+
+            // The front end builds the block's CSS in view.js; it loads a Google
+            // Font only while an administrator has turned them on. Always printed,
+            // true or false, so the name is always declared.
+            if (wp_script_is('bab-accordion-view-script', 'registered')) {
+                wp_add_inline_script(
+                    'bab-accordion-view-script',
+                    sprintf('const babgooglefonts = %s;', wp_json_encode(babOptions::googleFonts())),
+                    'before'
+                );
+            }
+        }
+
+        /**
+         * The same flag for the editor, plus the Settings page URL that the
+         * Typography note links to (administrators only, since only they can
+         * change the setting).
+         */
+        public function editorGoogleFonts() {
+            if (!wp_script_is('bab-accordion-editor-script', 'registered')) {
+                return;
+            }
+
+            $google_fonts = babOptions::googleFonts();
+
+            wp_add_inline_script(
+                'bab-accordion-editor-script',
+                sprintf(
+                    'const babgooglefonts = %s; const babgooglefontsurl = %s;',
+                    wp_json_encode($google_fonts),
+                    wp_json_encode(!$google_fonts && current_user_can('manage_options') ? babOptions::settingsUrl() : '')
+                ),
+                'before'
+            );
         }
     }
 

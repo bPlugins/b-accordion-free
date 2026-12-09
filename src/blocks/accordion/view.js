@@ -4,6 +4,11 @@ import Style from './Components/Common/Style';
 import ThemeSwitch from './Components/Common/theme/ThemeSwicth';
 import { renderFaqSchema } from './Components/Common/Schema';
 import { withFreeTheme } from './utils/themes';
+import { setGoogleFonts } from '../../../../bpl-tools/utils/googleFonts';
+
+// A chosen Google Font loads only while an administrator has turned Google
+// Fonts on; the flag is printed before this script by accordion-block.php.
+setGoogleFonts('undefined' !== typeof babgooglefonts && true === babgooglefonts);
 
 // Accordion
 const initAccordions = () => {

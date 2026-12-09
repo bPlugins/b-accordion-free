@@ -20,6 +20,7 @@ if (!class_exists('babPlugin')) {
         }
         public function pluginsDependency()
         {
+            require_once BAB_DIR_PATH . 'includes/class_babOptions.php';
             require_once BAB_DIR_PATH . 'includes/class_babBlockCategory.php';
             require_once BAB_DIR_PATH . 'accordion-block.php';
             require_once BAB_DIR_PATH . 'includes/class_babAdmin.php';

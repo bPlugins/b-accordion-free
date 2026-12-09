@@ -7,7 +7,18 @@ import ThemeSwitch from '../Common/theme/ThemeSwicth';
 import { withSelect } from "@wordpress/data";
 import FrontShortCode from '../../Shortcode/Frontend_ShortCode';
 import { withFreeTheme } from '../../utils/themes';
+import { setGoogleFonts } from '../../../../../../bpl-tools/utils/googleFonts';
 
+/*
+ * Google Fonts load only after an administrator turns them on in
+ * Accordion > Demo & Help > Settings. Both consts are printed by
+ * babBlock::editorGoogleFonts(); the URL is empty for anyone who cannot
+ * change the setting.
+ */
+setGoogleFonts({
+	enabled: 'undefined' !== typeof babgooglefonts && true === babgooglefonts,
+	settingsUrl: 'undefined' !== typeof babgooglefontsurl && 'string' === typeof babgooglefontsurl ? babgooglefontsurl : '',
+});
 
 const Edit = props => {
 	const { setAttributes, clientId, device, postType, postId } = props;

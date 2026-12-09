@@ -32,11 +32,6 @@ Use it to organize frequently asked questions, product information, documentatio
 
 Start with the free accordion block and its three free themes. When you need more specialized layouts, B Accordion Pro adds premium themes and additional blocks for steps, tabs, nested accordions, and creative interactive layouts.
 
-### Why Accordion?
-
-Walls of text push visitors away. **B Accordion** lets you organize FAQs, toggle content, feature lists, timelines, and page sections into tidy panels that expand only when a visitor wants the details - keeping your pages short, focused, and easy to navigate.
-
-Built specifically for the WordPress block editor, the plugin focuses on ease of use, performance, and flexibility. Add unlimited accordion blocks, switch between vertical and horizontal layouts, pick a theme, and fine-tune colors and fonts - all from the block sidebar, with a smooth experience on every device.
 
 ### Free Features
 
@@ -106,12 +101,6 @@ Break large amounts of information into smaller expandable sections to make cont
 
 Use vertical accordions for FAQs, documentation and long-form content, or horizontal accordions for feature sections, services and portfolios. Both layouts are responsive on desktop, tablet and mobile.
 
-== SEO-Friendly Accordion Content ==
-
-B Accordion includes schema markup support for applicable accordion content, helping you structure relevant content for search engines.
-
-You can use the plugin to organize FAQ and informational content into clearly structured sections while keeping the user experience clean and easy to navigate.
-
 
 ## Happy User of Accordion? ##
 
@@ -173,7 +162,15 @@ The JavaScript and CSS files in the `build/` folder are compiled from human-read
 
 == External services ==
 
-This plugin can connect to the services below. Each one is contacted only after the action described for it, and none of them is contacted when the plugin is simply installed and active. Your site's front end contacts none of them.
+This plugin can connect to the services below. Each one is contacted only after the action described for it, and none of them is contacted when the plugin is simply installed and active. Your site's front end contacts none of them unless an administrator turns on Google Fonts.
+
+= Google Fonts (fonts.googleapis.com and fonts.gstatic.com) =
+Off by default. Fonts load from Google only after an administrator turns on **Load Google Fonts** in **Accordion > Demo & Help > Settings**, and only for an Accordion block that has a font chosen in its Typography settings. While it is off, nothing is requested from Google.
+
+* **When:** Only while Load Google Fonts is on, when a page that shows such a block is opened, in the editor and on your site.
+* **Data sent:** The browser of the person viewing the page requests the font from Google, which receives the font name, their IP address, and their browser details.
+* **Terms of service:** https://developers.google.com/fonts/terms
+* **Privacy policy:** https://policies.google.com/privacy
 
 = bPlugins product API (api.bplugins.com) =
 Loads the current plans and prices of B Accordion Pro for the plugin's own **Pricing** and **Feature Comparison** pages (under **Accordion > Demo & Help**).
@@ -208,7 +205,7 @@ The **Our Plugins** page of the dashboard lists other bPlugins plugins using the
 
 == Privacy ==
 
-B Accordion does not collect, store or send any personal data. It sets no cookies and adds no tracking. The front end of your site makes no requests to outside servers.
+B Accordion does not collect, store or send any personal data. It sets no cookies and adds no tracking. The front end of your site makes no requests to outside servers, unless an administrator turns on Load Google Fonts (see External services).
 
 == Installation ==
 
@@ -289,7 +286,7 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
  
 == Changelog ==
 
-= 2.1.4 - 2026-12-05 =
+= 2.1.4 - 2026-12-09 =
 * Added: Human-readable source code (`src/`, `package.json`, `webpack.config.js`) and build instructions; public source repository linked in the readme.
 * Added: "External services" section in the readme.
 * Update: Accordion block now uses block apiVersion 3 (iframe editor compatible, WordPress 7.0+).
@@ -304,16 +301,7 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 * Update: The Accordion post type is no longer locked to the Accordion block.
 * Update: Zebra Accordion library updated to 1.3.0 (adds ARIA attributes).
 * Update: All strings use the b-accordion text domain and are translatable.
-* Update: Plugin logo on the dashboard is bundled with the plugin (not loaded from ps.w.org); unused license-activation code removed from the free dashboard.
-* Update: Script handles are prefixed (bab-), asset versions no longer change on every page load, and an uninstall routine removes the plugin's options (accordion posts are kept).
-* Fix: Readme feature list now matches the free plugin (built-in toggle icons); remaining editor labels are translatable; the shortcode copy field no longer uses inline JavaScript.
-* Removed: Freemius Lite SDK (usage-data opt-in screen, its admin notice and the redirect after activation). The plugin no longer collects or sends usage data.
-* Update: The block is now called "B Accordion" in the block inserter, so it is not confused with the WordPress core Accordion block. Saved blocks are not affected.
-* Added: The [bab_accordion id="…"] shortcode. The old [accordion id="…"] shortcode keeps working.
-* Fix: The dashboard no longer mentions layouts and theme counts the free plugin does not have; unused premium checks and two unused images removed.
-* Update: Shorter readme.
-* Update: The ESLint settings moved from the hidden .eslintrc.js file into package.json, so the plugin ships no hidden files.
-* Update: The Pro card on the dashboard is now headed "What B-Accordion Pro Adds".
+
 
 = 2.1.3 - 2026-12-02 =
 * Added: Black Friday deal page in the plugin menu (hidden on sites with an active Pro licence).

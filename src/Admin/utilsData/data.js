@@ -1,4 +1,6 @@
 
+import { __ } from '@wordpress/i18n';
+
 // Plugin logo is bundled with the plugin (not loaded from ps.w.org).
 import pluginLogo from "../images/icon-128x128.png";
 
@@ -40,7 +42,7 @@ export const elementorTabIcon = (
 );
 
 export const dashboardInfo = (info) => {
-    const { version, adminUrl = '', nonce, action } = info;
+    const { version, adminUrl = '', nonce, action, googleFonts = false, deleteDataOnUninstall = false, settingsNonce = '' } = info;
 
     const adminBase = adminUrl ? adminUrl : 'wp-admin/';
     const cleanAdminUrl = adminBase.endsWith('/') ? adminBase : `${adminBase}/`;
@@ -73,7 +75,25 @@ export const dashboardInfo = (info) => {
             label: "Start Now",
             url: `${cleanAdminUrl}post-new.php?post_type=accordion_block`,
         },
+        // Settings page (see includes/class_babOptions.php).
+        googleFonts,
+        deleteDataOnUninstall,
+        // bpl-tools Admin/Settings posts this as `nonce` with its uninstall toggle.
+        uninstallNonce: settingsNonce,
+        settingsNonce,
     };
+};
+
+/**
+ * The Settings page (bpl-tools Admin/Settings). Its Danger Zone toggle saves
+ * through this action; see babOptions::saveUninstallOption().
+ */
+export const settingsInfo = {
+    ajaxAction: 'bab_save_uninstall_option',
+    cleanupItems: [
+        __('All accordions (the Accordion post type) and their revisions', 'b-accordion'),
+        __('Plugin settings: Google Fonts and disabled blocks', 'b-accordion'),
+    ]
 };
 
 export const welcomeInfo = () => {

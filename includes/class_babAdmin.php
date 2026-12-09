@@ -61,7 +61,11 @@ if (!class_exists('babAdmin')) {
                 'version' => BAB_PLUGIN_VERSION,
                 'adminUrl' => admin_url(),
                 'nonce' => wp_create_nonce('bab_admin_nonce'),
-                'action' => 'bab_get_blocks'
+                'action' => 'bab_get_blocks',
+                // Settings page: both off by default (see includes/class_babOptions.php).
+                'googleFonts' => babOptions::googleFonts(),
+                'deleteDataOnUninstall' => babOptions::get('delete_data'),
+                'settingsNonce' => wp_create_nonce(babOptions::NONCE)
             ])); ?>'></div>
             <?php
         }
