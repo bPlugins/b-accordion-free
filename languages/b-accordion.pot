@@ -1,0 +1,1531 @@
+# Copyright (C) 2026 bPlugins
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Accordion – Organize Content into Clean Collapsible Sections 2.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/b-accordion\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-09T03:40:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: b-accordion\n"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "Accordion – Organize Content into Clean Collapsible Sections"
+msgstr ""
+
+#. Description of the plugin
+#: index.php
+msgid "Display customizable accordion in beautiful way."
+msgstr ""
+
+#. Author of the plugin
+#: index.php
+msgid "bPlugins"
+msgstr ""
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://bplugins.com"
+msgstr ""
+
+#: includes/class_babAdmin.php:22
+msgid "Accordion"
+msgstr ""
+
+#: includes/class_babAdmin.php:24
+msgid "Add New"
+msgstr ""
+
+#: includes/class_babAdmin.php:25
+msgid "Add New Accordion"
+msgstr ""
+
+#: includes/class_babAdmin.php:26
+msgid "Edit Accordion"
+msgstr ""
+
+#: includes/class_babAdmin.php:27
+msgid "There is no accordion please add one"
+msgstr ""
+
+#: includes/class_babAdmin.php:28
+msgid "Accordion Published"
+msgstr ""
+
+#: includes/class_babAdmin.php:29
+msgid "Accordion Updated"
+msgstr ""
+
+#: includes/class_babAdmin.php:46
+#: includes/class_babAdmin.php:47
+msgid "Demo & Help"
+msgstr ""
+
+#: includes/class_babAdmin.php:76
+msgid "ShortCode"
+msgstr ""
+
+#: includes/class_babAdmin.php:77
+msgid "Date"
+msgstr ""
+
+#: includes/class_babAdmin.php:85
+#: build/blocks/accordion/index.js:1
+#: build/shortcode.js:1
+msgid "Copy To Clipboard"
+msgstr ""
+
+#: includes/class_babAjax.php:17
+msgid "Invalid request."
+msgstr ""
+
+#: includes/class_babAjax.php:21
+#: includes/class_babOptions.php:103
+msgid "You are not allowed to change this setting."
+msgstr ""
+
+#: includes/class_babBlockCategory.php:16
+msgid "B Accordion"
+msgstr ""
+
+#: includes/class_babOptions.php:132
+msgid "Google Fonts are on. Fonts chosen in the Accordion block now load from Google."
+msgstr ""
+
+#: includes/class_babOptions.php:133
+msgid "Google Fonts are off. Nothing is loaded from Google."
+msgstr ""
+
+#: includes/class_babOptions.php:153
+msgid "Data deletion enabled. Your accordions and settings will be deleted when the plugin is deleted."
+msgstr ""
+
+#: includes/class_babOptions.php:154
+msgid "Your accordions and settings will be kept when the plugin is deleted."
+msgstr ""
+
+#: includes/class_babPlugin.php:75
+msgid "Please provide a valid ID."
+msgstr ""
+
+#: includes/class_babPlugin.php:84
+msgid "Invalid accordion ID."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Get Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Required"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "All Blocks"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Loading..."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Saved successfully!"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Failed to save"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Saving changes..."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Search..."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Activate All"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Deactivate All"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "No blocks found matching your search..."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s matching \"<search />\""
+msgid_plural "<strong>%1$d</strong> demos in %2$s matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s"
+msgid_plural "<strong>%1$d</strong> demos in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> demo matching \"<search />\""
+msgid_plural "<strong>%d</strong> demos matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> demo"
+msgid_plural "<strong>%d</strong> demos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+msgid "Live Demos"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "See the %s in action"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Browse ready-made demos - click any card to open the live demo in a new tab."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Search demos…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Clear search"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "All"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "No demos found"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Try a different search or category."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Open demo"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Monthly"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Yearly"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Lifetime"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Loading the latest pricing…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Save %d%%"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Pricing"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Pick the plan that fits your project"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Same powerful features on every plan — just choose how many sites you need. Upgrade or downgrade any time."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Same on every plan"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Everything you get, on every license"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Every feature is available on every license tier. The only difference is how many sites you can activate the plugin on."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "14 days money back"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Risk-free purchase"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Lifetime updates"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Plugins updates"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "On every plan"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Priority support"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Get help when you need it"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Secure checkout"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Powered by Freemius"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Can I upgrade my plan later?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Yes - you can upgrade any time from your account. We prorate the difference automatically."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Will I receive updates if I purchase a lifetime license?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Yes, a lifetime license holds lifetime updates and never expires, ensuring you always have access to the latest features and bug fixes without recurring fees."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "What happens after my license expires?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Do you offer refunds?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Absolutely. Every plan is backed by a 14 days no-questions-asked money-back guarantee."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "/mo"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "/yr"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Single Site"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+msgid "Unlimited Sites"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "For solo creators"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "For freelancers"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "For agencies & enterprise"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Most Popular"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "≈ $%s per site"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Use on every site you build."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Billed yearly · $%s/mo"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "One-time payment, pay once forever."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Billed monthly, cancel anytime."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "No plans available right now."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "/mo · billed monthly"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "/yr · billed yearly"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "one-time"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Loading feature comparison…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Compare"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Ready to unlock everything?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Upgrade to Pro and get every feature, future updates, and priority support — backed by a 14 days money-back guarantee."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Get Pro now →"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "See exactly what unlocks when you upgrade."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> feature is exclusive to Pro."
+msgid_plural "<strong>%d</strong> features are exclusive to Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+msgid "Free forever — all the essentials to get started."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Everything in Free, plus advanced features and priority support."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "forever"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "You Already Have It"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Get Pro →"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Filter features…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Clear filter"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Feature"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Free"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "No features match your search."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Pro only"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Included"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Not included"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "%s out of 5"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Activated"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Activate"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Activating…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Installing…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Failed"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Install & Activate"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Active"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Fetching plugins from the WordPress directory…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Made by bPlugins"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Discover more plugins from our team"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Search plugins…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Sort by"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Popular"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Top Rated"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "A–Z"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> plugin matching \"<search />\""
+msgid_plural "<strong>%d</strong> plugins matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "<strong>%d</strong> plugin"
+msgid_plural "<strong>%d</strong> plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/admin-dashboard.js:2
+msgid "No plugins match"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Try a different keyword."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Video"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Your browser does not support the video tag."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Plugin active"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Pro Plan"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Free Plan"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Welcome to %s"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Hi <strong>%s</strong>,"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Play product walkthrough"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Watch quick start · 2 min"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: build/blocks/accordion/index.js:1
+msgid "Read Documentation"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "View Demos"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Close video"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "%s walkthrough"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Getting Started"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Read the %s Documentation"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Read the Full Documentation"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Watch Tutorial"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Go %s Pro & Unlock More!"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "View Pricing Plan"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "%s Pro features"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#: build/blocks/accordion/index.js:1
+msgid "Contact Support"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Join Our Community"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Join Now →"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Request a Feature"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Submit Request →"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Leave a Review"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "All plugin posts and custom post types"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Plugin settings and options"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Layout configuration and meta data"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Taxonomy terms and associations"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "All tracking and analytics data"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Settings"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Manage plugin preferences"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "Control how %s behaves on your site. Destructive options live in their own clearly-marked zone."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Data deletion is enabled"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Your data is protected"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "All plugin data will be permanently removed if the plugin is uninstalled."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Even if you deactivate or uninstall the plugin, your settings and data stay intact."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Danger Zone"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Delete plugin data on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "When enabled, every piece of %s data is wiped from your database the moment the plugin is uninstalled."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "What will be permanently deleted:"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "This action cannot be undone. Deactivating the plugin alone is non-destructive — your data is only deleted when you also click \"Delete\" on the plugins screen."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Toggle data deletion on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Deletion is ON"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Deletion is OFF"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Data will be removed on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Saving…"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Dismiss"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Enable data deletion on uninstall?"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Close"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Switching this on means that the next time this plugin is uninstalled, all data, configurations, and settings will be permanently removed from your database."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "There is no recovery once data is deleted. Make sure you have a recent backup."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Type <code>DELETE</code> to confirm"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Cancel"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Enable deletion"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Plugin from bPlugins"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Toggle navigation"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Our Plugins"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Upgrade Pro"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Load Google Fonts"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Load the fonts chosen in the Accordion block's Typography settings from Google Fonts (fonts.googleapis.com and fonts.gstatic.com). While this is on, the browser of everyone who views a page with such a block, in the editor and on your site, requests the font from Google, which receives their IP address and browser details. While it is off, nothing is requested from Google and a chosen font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "On"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Off"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Fonts chosen in the Accordion block load from Google."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Nothing is loaded from Google."
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "All accordions (the Accordion post type) and their revisions"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+msgid "Plugin settings: Google Fonts and disabled blocks"
+msgstr ""
+
+#: build/admin-dashboard.js:2
+#, js-format
+msgid "What %s Pro Adds"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Palette"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Custom"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Global Colors"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Customize"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Theme Colors"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Reset"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Color:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Normal"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Hover"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Solid"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Dashed"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Dotted"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Double"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Groove"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Inset"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Outset"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Ridge"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "All Sides"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Bottom"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top Bottom"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top Right Bottom"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top Right Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Top Bottom Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Right Bottom"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Right Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Right Bottom Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Bottom Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Rose Pink"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Sky Blue"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Sunset Orange"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Emerald Green"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Lavender Red"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Violet Purple"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Gradient"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Default"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Auto"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Hidden"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Visible"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Scroll"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "None"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Up"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Down"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Up Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Up Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Down Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Fade Down Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Flip Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Flip Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Flip Up"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Flip Down"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom In"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom In Up"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom In Down"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom In Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom In Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom Out"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom Out Up"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom Out Down"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom Out Right"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Zoom Out Left"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Colors:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Background:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Background Color:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Help"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Rate Plugin"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Other Plugins"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Duplicate"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Remove"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Item"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+#, js-format
+msgid "%1$s %2$d:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+#, js-format
+msgid "Add New %s"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Italic"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Oblique"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Capitalize"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Uppercase"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Lowercase"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Underline"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Overline"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Line Through"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Google Fonts are off."
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "This font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Turn on Google Fonts"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Ask an administrator to turn on Google Fonts."
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Typography:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Font Family:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Weight:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Search Font"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Load Google Font"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Font Size:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Font Style:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Text Transform:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Text Decoration:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Line Height:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Letter Spacing:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "General"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Style"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Theme One"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Theme Two"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Title:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Accordion Title"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Theme Switch"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Theme"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "FAQ Schema Settings"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Enable FAQ Schema"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Accordions"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Accordion Settings"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Layout:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Vertical"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Horizontal"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Set accordion icon:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Select your icon position:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Right Side"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Left Side"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Recommended icons:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Shadow"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Horizontal Offset:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Vertical Offset:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Blur:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Blur cannot be negative value!"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Spreed:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Shadow Inset?"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Title"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Border"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Active Border"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "On horizontal layout the border will work different. All side will work for opposite."
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Content"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Shadow container:"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Toggle Icon"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Icon Color"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Icon Active Color"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+#: build/shortcode.js:1
+msgid "Copied Successfully!"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Copy the shortcode and use it anywhere."
+msgstr ""
+
+#: build/blocks/accordion/block.json
+msgctxt "block title"
+msgid "B Accordion"
+msgstr ""
+
+#: build/blocks/accordion/block.json
+msgctxt "block description"
+msgid "A lightweight accordion block to display FAQs and content sections with customizable styles, smooth animations, and responsive design."
+msgstr ""
+
+#: build/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "accordion"
+msgstr ""
+
+#: build/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "horizontal accordion"
+msgstr ""
+
+#: build/blocks/accordion/block.json
+msgctxt "block keyword"
+msgid "vertical accordion"
+msgstr ""
