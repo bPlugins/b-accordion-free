@@ -8,6 +8,10 @@ if (!class_exists('babBlock')) {
     class babBlock {
         /**
          * Blocks shipped with this plugin.
+         *
+         * The block name 'bab/accordion' (set in block.json) is kept for existing
+         * content: every saved post stores it in its block markup, so renaming it
+         * would turn those accordions into "unsupported block" notices.
          */
         private $blocks = ['accordion'];
 
@@ -27,7 +31,8 @@ if (!class_exists('babBlock')) {
 
             // The front end builds the block's CSS in view.js; it loads a Google
             // Font only while an administrator has turned them on. Always printed,
-            // true or false, so the name is always declared.
+            // true or false, so the name is always declared. The name 'babgooglefonts'
+            // is kept: the compiled view.js and editor script read it by this name.
             if (wp_script_is('bab-accordion-view-script', 'registered')) {
                 wp_add_inline_script(
                     'bab-accordion-view-script',

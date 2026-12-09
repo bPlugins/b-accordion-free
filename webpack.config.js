@@ -1,3 +1,4 @@
+const path = require('path');
 const defaultConfig = require('@wordpress/scripts/config/webpack.config');
 const ESLintPlugin = require('eslint-webpack-plugin');
 const { Compilation, sources } = require('webpack');
@@ -46,6 +47,16 @@ module.exports = {
 		...defaultConfig.entry(),
 		shortcode: "./src/blocks/accordion/Shortcode/shortcode.js",
 		"admin-dashboard": "./src/Admin/Dashboard.js",
+	},
+	resolve: {
+		...defaultConfig.resolve,
+		alias: {
+			...defaultConfig.resolve?.alias,
+			// bpl-tools imports immer from its own node_modules, this plugin from
+			// its own, so webpack bundled two copies of the same version. Both now
+			// use this plugin's copy: the same file (dist/immer.mjs) as before.
+			immer$: path.resolve(__dirname, 'node_modules/immer/dist/immer.mjs'),
+		},
 	},
 	plugins: [
 		...plugins,

@@ -35,7 +35,8 @@ if ( ! function_exists( 'bab_accordion_allowed_html' ) ) {
 	/**
 	 * HTML allowed in accordion titles and content: everything allowed in post
 	 * content, plus video embeds (iframe), which older accordions may contain.
-	 * Scripts, inline event handlers and <style> are always removed.
+	 * Scripts, inline event handlers and <style> are always removed. Which iframe
+	 * addresses may stay is checked afterwards by b_accordion_filter_iframes().
 	 */
 	function bab_accordion_allowed_html() {
 		$allowed = wp_kses_allowed_html( 'post' );
@@ -55,6 +56,93 @@ if ( ! function_exists( 'bab_accordion_allowed_html' ) ) {
 		];
 
 		return $allowed;
+	}
+}
+
+if ( ! function_exists( 'b_accordion_iframe_src_allowed' ) ) {
+	/**
+	 * Whether an iframe address is a video or map embed that accordions may show.
+	 *
+	 * Allowed: YouTube, Vimeo and Google Maps, over http, https or a protocol-
+	 * relative "//" address, which is what embeds saved by earlier versions use.
+	 * The host is compared whole (wp_parse_url), so an address such as
+	 * youtube.com.example.net is not allowed. Sites can add hosts with the
+	 * `b_accordion_allowed_iframe_hosts` filter (host => required path start).
+	 *
+	 * @param string $src The iframe's src, as wp_kses() printed it.
+	 * @return bool
+	 */
+	function b_accordion_iframe_src_allowed( $src ) {
+		$src = trim( html_entity_decode( (string) $src, ENT_QUOTES, 'UTF-8' ) );
+
+		if ( 0 === strpos( $src, '//' ) ) {
+			$src = 'https:' . $src;
+		}
+
+		$parts = wp_parse_url( $src );
+
+		if ( empty( $parts['host'] ) || empty( $parts['scheme'] ) || ! in_array( strtolower( $parts['scheme'] ), [ 'http', 'https' ], true ) ) {
+			return false;
+		}
+
+		$hosts = apply_filters(
+			'b_accordion_allowed_iframe_hosts',
+			[
+				'www.youtube.com'          => '',
+				'youtube.com'              => '',
+				'm.youtube.com'            => '',
+				'www.youtube-nocookie.com' => '',
+				'youtube-nocookie.com'     => '',
+				'player.vimeo.com'         => '',
+				'www.google.com'           => '/maps',
+				'maps.google.com'          => '',
+			]
+		);
+
+		$host = strtolower( $parts['host'] );
+
+		if ( ! is_array( $hosts ) || ! array_key_exists( $host, $hosts ) ) {
+			return false;
+		}
+
+		$path_start = (string) $hosts[ $host ];
+		$path       = isset( $parts['path'] ) ? $parts['path'] : '';
+
+		return '' === $path_start || 0 === strpos( $path, $path_start );
+	}
+}
+
+if ( ! function_exists( 'b_accordion_filter_iframes' ) ) {
+	/**
+	 * Removes every iframe whose address is not an allowed video or map embed
+	 * (see b_accordion_iframe_src_allowed()). Runs on output only: saved
+	 * accordions are not changed, and their YouTube, Vimeo and Google Maps
+	 * embeds show as before.
+	 *
+	 * @param string $html Title or content, already cleaned by wp_kses().
+	 * @return string
+	 */
+	function b_accordion_filter_iframes( $html ) {
+		if ( false === stripos( $html, '<iframe' ) ) {
+			return $html;
+		}
+
+		// One iframe: its opening tag, plus its body and closing tag when they come
+		// before the next iframe, so a removed iframe never takes other text with it.
+		$filtered = preg_replace_callback(
+			'#<iframe\b[^>]*>(?:(?:(?!<iframe\b).)*?</iframe>)?#is',
+			function ( $match ) {
+				if ( preg_match( '#\ssrc\s*=\s*(["\'])(.*?)\1#is', $match[0], $src ) && b_accordion_iframe_src_allowed( $src[2] ) ) {
+					return $match[0];
+				}
+
+				return '';
+			},
+			$html
+		);
+
+		// If the pattern fails, fall back to the post-content rules (no iframes).
+		return null === $filtered ? wp_kses( $html, wp_kses_allowed_html( 'post' ) ) : $filtered;
 	}
 }
 
@@ -83,7 +171,7 @@ if ( ! function_exists( 'bab_sanitize_accordion_attributes' ) ) {
 						}
 
 						$item[ $field ] = in_array( $field, [ 'title', 'content' ], true )
-							? wp_kses( $field_value, $allowed )
+							? b_accordion_filter_iframes( wp_kses( $field_value, $allowed ) )
 							: sanitize_text_field( $field_value );
 					}
 

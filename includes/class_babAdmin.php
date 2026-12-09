@@ -16,6 +16,10 @@ if (!class_exists('babAdmin')) {
         }
         public function bab_accordion_block_post_type()
         {
+            // Post type name kept as 'accordion_block' (no plugin prefix) for existing
+            // accordions: every saved accordion and every [accordion id="…"] shortcode
+            // points to it, and B Accordion Pro registers the same post type.
+            // Renaming it would hide all accordions saved by earlier versions.
             register_post_type(
                 'accordion_block',
                 array(

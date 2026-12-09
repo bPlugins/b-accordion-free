@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Accordion – Organize Content into Clean Collapsible Sections
- * Description: Display customizable accordion in beautiful way.
+ * Description: Create responsive vertical and horizontal accordions in Gutenberg for FAQs and collapsible content.
  * Version: 2.1.4
  * Requires at least: 6.5
  * Requires PHP: 7.4

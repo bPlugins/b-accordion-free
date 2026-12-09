@@ -7,6 +7,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( ! class_exists( 'babAjax' ) ) {
     class babAjax {
         public function __construct() {
+            // AJAX action name kept as 'bab_get_blocks': the compiled dashboard script
+            // calls it, and B Accordion Pro uses the same action.
             add_action( 'wp_ajax_bab_get_blocks', [ $this, 'bab_get_blocks' ] );
         }
 
@@ -21,6 +23,9 @@ if ( ! class_exists( 'babAjax' ) ) {
                 wp_send_json_error( __( 'You are not allowed to change this setting.', 'b-accordion' ) );
             }
 
+            // Option name kept as 'bab_disabled_blocks' for existing sites: it holds
+            // the block on/off choices saved by earlier versions, and B Accordion Pro
+            // reads the same option.
             $db_data = (array) get_option( 'bab_disabled_blocks', [] );
 
             // No payload → this is a read request, return the stored list.

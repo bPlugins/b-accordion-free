@@ -20,13 +20,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( ! class_exists( 'babOptions' ) ) {
 	class babOptions {
 
-		/** The options array. */
+		/**
+		 * The options array. Name kept as 'bab_options' for existing sites: the
+		 * settings saved by earlier versions are stored under it.
+		 */
 		const KEY = 'bab_options';
 
 		/** Nonce action for the settings saved from the dashboard. */
 		const NONCE = 'bab_settings';
 
 		public function __construct() {
+			// AJAX action names are kept as they are: the compiled dashboard script
+			// (build/admin-dashboard.js) calls them by these names.
 			add_action( 'wp_ajax_bab_save_google_fonts', [ $this, 'saveGoogleFonts' ] );
 			add_action( 'wp_ajax_bab_save_uninstall_option', [ $this, 'saveUninstallOption' ] );
 		}

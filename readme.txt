@@ -1,5 +1,5 @@
 === Accordion – Organize Content into Clean Collapsible Sections ===
-Contributors: bplugins, abuhayat, prosanta10 
+Contributors: bplugins, abuhayat, prosanta10
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: accordion, accordion block, horizontal accordion, FAQ, Gutenberg block
 Requires at least: 6.5
@@ -8,10 +8,10 @@ Stable tag: 2.1.4
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
- 
+
 Create responsive vertical and horizontal accordions in Gutenberg for FAQs, documentation, product information, and collapsible content.
 
-== Description == 
+== Description ==
 
 **Turn long, cluttered pages into clean, collapsible sections your visitors can scan in seconds - no code required.**
 
@@ -22,7 +22,7 @@ B Accordion is a WordPress Gutenberg accordion block plugin for creating expanda
 Add an accordion block, enter your content, choose a layout, and customize its appearance from the WordPress block editor. No coding is required.
 
 Whether you need a simple FAQ section or a more visual horizontal accordion, B Accordion helps organize information into clear, easy-to-navigate panels.
- 
+
 
 ### What Is B Accordion?
 
@@ -62,10 +62,10 @@ B Accordion includes a free Gutenberg accordion block with the essential tools f
 - **Vertical Timeline Theme** - present chronological content such as milestones or project phases.
 - **History Timeline Theme** - a date-focused layout for historical events or company timelines.
 - **Tabbed Accordion Theme** - a hybrid layout combining tabs and accordions for large content sections.
-- **Magnetic Accordion Block** - a new accordion layout combining tabs and accordions for large content sections.
+- **Magnetic Accordion Block** - a bold numbered FAQ accordion with an accented active card, an optional image, and a magnetic hover button.
 - **Circle Accordion Block** - a new circle based accordion layout for large content sections.
-- **Tabs Block** - a new tabs layout combining tabs and accordions for large content sections.
-- **Nested Accordion Block** - a new nested accordion layout combining tabs and accordions for large content sections.
+- **Tabs Block** - responsive tabbed content with smooth animations and an optional accordion mode on mobile.
+- **Nested Accordion Block** - a multi-level accordion for FAQs, documentation, and other structured content.
 - **Steps Block** - create visual step-by-step content.
 
 ### Priority Technical Support: Get faster access to developer support for assistance, fixes, and updates.
@@ -112,7 +112,7 @@ Use vertical accordions for FAQs, documentation and long-form content, or horizo
 === How to Use Accordion - Step-by-Step Guide ===
 Getting started with B Accordion is quick and easy!
 
-== Step-by-Step Instructions ==
+= Step-by-Step Instructions =
 
 1. **Install** and **activate** the plugin.
 2. Open the page or post into WordPress block editor.
@@ -208,11 +208,11 @@ B Accordion does not collect, store or send any personal data. It sets no cookie
 
 = From Gutenberg Editor: =
 1. Go to the WordPress Block/Gutenberg Editor
-2. Search For ** Accordion**
-3. Click on the **Accordion** to add the block
+2. Search for **B Accordion**
+3. Click on **B Accordion** to add the block
 
 = Download & Upload: =
-1. Download the ** B Accordion** plugin (*.zip file*)
+1. Download the **B Accordion** plugin (*.zip file*)
 2. In your admin area, go to the Plugins menu and click on **Add New**
 3. Click on **Upload Plugin** and choose the **`b-accordion.zip`** file and click on **Install Now**
 4. Activate the plugin and Enjoy!
@@ -280,7 +280,7 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 11. Accordion block in the editor
 12. Accordion block settings
 
- 
+
 == Changelog ==
 
 = 2.1.4 - 2026-12-09 =
@@ -315,8 +315,8 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 * Updade: Admin Dashboard.
 
 = 2.0.3 - 2026-03-07 =
-* Security & Standards: 
- - Added direct file access protection (ABSPATH check) in PHP files 
+* Security & Standards:
+ - Added direct file access protection (ABSPATH check) in PHP files
  - Prefixed global functions to follow WordPress coding standards
  - Improved shortcode validation
  - Updated readme.txt plugin name to match PHP header

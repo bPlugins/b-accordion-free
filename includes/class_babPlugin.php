@@ -4,6 +4,9 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
+// Class names (babPlugin, babBlock, babAdmin, babAjax, babOptions,
+// babBlockCategory) match B Accordion Pro's, which takes over when it is active.
+// Each is wrapped in class_exists() so the two plugins never declare one twice.
 if (!class_exists('babPlugin')) {
     class babPlugin
     {
