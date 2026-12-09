@@ -11,7 +11,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
  
 Create responsive vertical and horizontal accordions in Gutenberg for FAQs, documentation, product information, and collapsible content.
 
-== Description ==
+== Description == 
 
 **Turn long, cluttered pages into clean, collapsible sections your visitors can scan in seconds - no code required.**
 
@@ -138,23 +138,20 @@ More plugins by bPlugins: [bplugins.com](https://bplugins.com/)
 
 == Source Code ==
 
-The JavaScript and CSS files in the `build/` folder are compiled from human-readable source using @wordpress/scripts (webpack).
-
-* Full plugin source code (public repository): [https://github.com/bPlugins/b-accordion-free](https://github.com/bPlugins/b-accordion-free)
-* The uncompiled source is also included in the plugin itself, in the `src/` folder, together with `package.json` and `webpack.config.js`.
+The non-minified source code is public on GitHub:
+* **Plugin source:** [github.com/bPlugins/b-accordion-free](https://github.com/bPlugins/b-accordion-free)
 * **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [2.0.1](https://github.com/bPlugins/bpl-tools/tree/v2.0.1)
-* Zebra Accordion 1.3.0, LGPL-3.0 (`assets/js/zebra_accordion.min.js`): [https://github.com/stefangabos/Zebra_Accordion](https://github.com/stefangabos/Zebra_Accordion)
 
 = Bundled third-party libraries =
 
-* Zebra Accordion 1.3.0 (LGPL-3.0): front-end accordion behaviour.
+* Zebra Accordion 1.3.0 (LGPL-3.0, `assets/js/zebra_accordion.min.js`): front-end accordion behaviour. Source: [github.com/stefangabos/Zebra_Accordion](https://github.com/stefangabos/Zebra_Accordion)
 * lucide-react (ISC), react-router-dom (MIT), immer (MIT): compiled into the `build/` files.
 * React, jQuery and the WordPress packages are not bundled; the plugin uses the copies that ship with WordPress.
 
 = How to build =
 
 1. Install Node.js (18 or newer) and npm.
-2. Clone the repository: `git clone https://github.com/bPlugins/b-accordion-free.git`
+2. Clone the repository: `git clone https://github.com/bPlugins/b-accordion-free.git b-accordion`
 3. Clone the shared components next to the plugin folder, at the tag this release uses: `git clone --branch v2.0.1 https://github.com/bPlugins/bpl-tools.git` (the plugin source imports it from `../bpl-tools`).
 4. In the plugin folder run `npm install`.
 5. Run `npm run build` to generate the `build/` folder, or `npm start` for development.
@@ -270,24 +267,24 @@ You can post questions on the [B Accordion support forum](https://wordpress.org/
 
 == Screenshots ==
 
-1. FAQ Admin Dashboard
-2. Add New FAQ (ShortCode)
-3. Default Accordion
-4. Theme 1 
-5. Theme 2
-6. Theme 3
-7. Theme 4
-8. Theme 5
-9. Theme 6
-10. Theme 7
-11. Gutenberg Block Support
-12. Gutenberg Block Settings
+1. Accordion dashboard
+2. Accordion shortcode
+3. Default theme
+4. Theme One
+5. Theme Two
+6. Progress Timeline theme (B Accordion Pro)
+7. Geometric Bold theme (B Accordion Pro)
+8. Vertical Timeline theme (B Accordion Pro)
+9. History Timeline theme (B Accordion Pro)
+10. Tabbed Accordion theme (B Accordion Pro)
+11. Accordion block in the editor
+12. Accordion block settings
 
  
 == Changelog ==
 
 = 2.1.4 - 2026-12-09 =
-* Added: Human-readable source code (`src/`, `package.json`, `webpack.config.js`) and build instructions; public source repository linked in the readme.
+* Added: Build instructions, and a link to the public source repository in the readme.
 * Added: "External services" section in the readme.
 * Update: Accordion block now uses block apiVersion 3 (iframe editor compatible, WordPress 7.0+).
 * Update: Built with bpl-tools v2.0.1. The dashboard styles no longer hide WordPress or other plugins' admin notices, and the shared dashboard and editor strings now use the plugin's text domain (b-accordion) so they can be translated.

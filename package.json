@@ -12,12 +12,7 @@
     "readme.txt",
     "includes",
     "assets",
-    "build",
-    "src",
-    "package.json",
-    "package-lock.json",
-    "webpack.config.js",
-    "babel.config.js"
+    "build"
   ],
   "scripts": {
     "packages-update": "wp-scripts packages-update",

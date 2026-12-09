@@ -1,6 +1,11 @@
 # Files left out of the WordPress.org release (SVN trunk / zip).
-# Source (src/), package.json, package-lock.json and webpack.config.js stay in,
-# as WordPress.org guideline 4 asks.
+# The source (src/) and the build configuration are not shipped: readme.txt
+# ("Source Code") links to them in the public repository, at the release tag.
+src
+package.json
+package-lock.json
+webpack.config.js
+babel.config.js
 .git
 .github
 .gitignore

@@ -35,6 +35,8 @@ if ( $bab_pro_installed ) {
 	return;
 }
 
+// Guard: a second load of this file in one request must not redeclare it.
+if ( ! function_exists( 'bab_uninstall_site' ) ) :
 /**
  * Clean up the current site.
  *
@@ -68,6 +70,7 @@ function bab_uninstall_site() {
 	delete_option( 'bab_disabled_blocks' );
 	delete_option( 'bab_options' );
 }
+endif;
 
 if ( is_multisite() ) {
 	foreach ( get_sites( [ 'fields' => 'ids', 'number' => 0 ] ) as $bab_site_id ) {

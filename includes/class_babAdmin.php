@@ -58,7 +58,7 @@ if (!class_exists('babAdmin')) {
             }
             ?>
             <div id='vgbDashboard' data-info='<?php echo esc_attr(wp_json_encode([
-                'version' => BAB_PLUGIN_VERSION,
+                'version' => BABF_PLUGIN_VERSION,
                 'adminUrl' => admin_url(),
                 'nonce' => wp_create_nonce('bab_admin_nonce'),
                 'action' => 'bab_get_blocks',

@@ -18,7 +18,7 @@ if (!class_exists('babBlock')) {
 
         public function onInit() {
             foreach ($this->blocks as $block_name) {
-                $block_path = BAB_DIR_PATH . 'build/blocks/' . $block_name;
+                $block_path = BABF_DIR_PATH . 'build/blocks/' . $block_name;
 
                 if (file_exists($block_path . '/block.json')) {
                     register_block_type($block_path);
